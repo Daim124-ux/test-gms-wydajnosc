@@ -3,6 +3,7 @@
 import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { Link } from '@/i18n/navigation';
 import { useRouter } from 'next/navigation';
+import { useTranslations } from 'next-intl';
 import { motion, AnimatePresence, useScroll, useTransform, MotionValue, useMotionValue, animate } from 'framer-motion';
 import { Trash2, Fence, Warehouse, DoorClosed, Home, Bike, Accessibility, Factory, Grip } from 'lucide-react';
 import ResponsiveAsset from '@/components/common/ResponsiveAsset';
@@ -171,6 +172,7 @@ const SamsungTabCard = ({ cat, idx, globalAngle, isActive, progress }: {
 };
 
 export default function HomeHero() {
+  const heroT = useTranslations('pages.home.hero');
   const [activeId, setActiveId] = useState<string>('garaze');
   const [isDesktop, setIsDesktop] = useState(false);
   const [isMounted, setIsMounted] = useState(false);
@@ -186,13 +188,38 @@ export default function HomeHero() {
   const sliderRef = useRef<HTMLDivElement>(null);
   const mobileSliderRef = useRef<HTMLDivElement>(null);
 
+  // Dynamic translated categories
+  const translatedCategories = useMemo(() => {
+    const keyMap: Record<string, string> = {
+      'bramy-garazowe': 'bramyGarazowe',
+      'zielony-dach': 'zielonyDach',
+      'drzwi-piwniczne': 'drzwiPiwniczne',
+      'bramy-segmentowe': 'bramySegmentowe',
+      'garaze-superstrong': 'garazeSuperstrong',
+    };
+    return CATEGORIES.map((cat) => {
+      const propKey = keyMap[cat.id] || cat.id;
+      let label = cat.label;
+      let callout = cat.callout;
+      try {
+        if (heroT.has(`categories.${propKey}` as any)) {
+          label = heroT(`categories.${propKey}` as any);
+        }
+        if (heroT.has(`callouts.${propKey}` as any)) {
+          callout = heroT(`callouts.${propKey}` as any);
+        }
+      } catch (e) {}
+      return { ...cat, label, callout };
+    });
+  }, [heroT]);
+
   // Robust pseudo-infinite scroll parameters
   const PX_PER_ITEM = 120;
   const ANGLE_SPACING = 20;
 
   // 4 loops of 11 categories = 44 items total
   // This gives the user 2 full loops to scroll up, and 2 full loops to scroll down.
-  const slots = useMemo(() => Array.from({ length: 4 }).flatMap(() => CATEGORIES), []);
+  const slots = useMemo(() => Array.from({ length: 4 }).flatMap(() => translatedCategories), [translatedCategories]);
   const NUM_SLOTS = slots.length;
 
   // Start exactly in the middle loop (index 22 is 'garaze')
@@ -385,17 +412,17 @@ export default function HomeHero() {
             transition={{ duration: 0.5 }}
             className="inline-flex items-center px-5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[11px] md:text-xs font-semibold tracking-[0.15em] uppercase mb-8"
           >
-            LIDER PRODUKCJI W POLSCE
+            {heroT('badge')}
           </motion.div>
 
           <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] leading-[1.1] mb-6 tracking-tight drop-shadow-xl font-medium">
-            Producent garaży, bram garażowych, altan i wiat
+            {heroT('titlePrefix')}
             <br />
-            <span className="font-bold">GMS System</span>
+            <span className="font-bold">{heroT('titleBrand')}</span>
           </h1>
 
           <p className="hidden md:block text-sm md:text-base lg:text-lg text-gray-200 mb-10 max-w-xl leading-relaxed drop-shadow-md font-light">
-            GMS System to firma tworzona z pasją i zaangażowaniem, z wieloletnim doświadczeniem na rynku. Jako producent garaży blaszanych, bram garażowych, wygrodzeń i wiat śmietnikowych oferujemy funkcjonalne i estetyczne rozwiązania, które zwiększają bezpieczeństwo i ułatwiają organizację przestrzeni zarówno na osiedlach, jak i na prywatnych posesjach. Poznaj nas bliżej i już dziś przekonaj się, co możesz zyskać, wybierając najwyższą jakość i wiedzę specjalistów w swojej dziedzinie!
+            {heroT('description')}
           </p>
 
           <div className="flex flex-row flex-wrap gap-3 sm:gap-5">
@@ -404,14 +431,14 @@ export default function HomeHero() {
               prefetch={false}
               className="inline-flex flex-1 justify-center items-center px-4 sm:px-10 py-3 sm:py-3.5 bg-[#ffcc33] hover:bg-[#e6b800] text-white text-[11px] sm:text-sm font-bold tracking-wide rounded-md transition-all text-center shadow-[0_0_20px_rgba(255,204,51,0.5)] whitespace-nowrap"
             >
-              SKONFIGURUJ POD SIEBIE
+              {heroT('configureBtn')}
             </Link>
             <Link
               href="/realizacje"
               prefetch={false}
               className="inline-flex flex-1 justify-center items-center px-4 sm:px-10 py-3 sm:py-3.5 bg-white/10 backdrop-blur-md border border-white/30 text-white hover:bg-white/20 text-[11px] sm:text-sm font-bold tracking-wide rounded-md transition-all text-center whitespace-nowrap"
             >
-              ZOBACZ REALIZACJE
+              {heroT('realizationsBtn')}
             </Link>
           </div>
         </div>
@@ -474,7 +501,7 @@ export default function HomeHero() {
           onTouchStart={registerInteraction}
           className="flex w-full overflow-x-auto snap-x snap-mandatory gap-4 px-[clamp(20px,2.4vw,44px)] pb-4 pt-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
         >
-          {CATEGORIES.map((cat, idx) => {
+          {translatedCategories.map((cat, idx) => {
             const isActive = activeId === cat.id;
             return (
               <Link 

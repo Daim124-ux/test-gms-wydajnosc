@@ -639,7 +639,7 @@
   grid-column: 1 / -1;
 }
 
-.studio input,
+.studio input:not([type="checkbox"]):not([type="radio"]),
 .studio textarea,
 .studio select {
   width: 100%;
@@ -652,7 +652,7 @@
   transition: 150ms ease;
 }
 
-.studio input,
+.studio input:not([type="checkbox"]):not([type="radio"]),
 .studio select {
   height: 38px;
   padding: 0 11px;
@@ -667,7 +667,7 @@
   line-height: 1.5;
 }
 
-.studio input:focus,
+.studio input:not([type="checkbox"]):not([type="radio"]):focus,
 .studio textarea:focus,
 .studio select:focus {
   border-color: #7ba1f4;

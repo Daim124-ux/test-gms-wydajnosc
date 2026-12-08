@@ -3,6 +3,7 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 import dynamic from 'next/dynamic';
 
 const InteractivePointCloud = dynamic(
@@ -23,6 +24,7 @@ const resolveMediaUrl = (url?: string) => {
 };
 
 export default function HomeConfiguratorPromo() {
+  const t = useTranslations('pages.home.configuratorPromo');
   const sectionRef = useRef(null);
   const isInView = useInView(sectionRef, { once: true, margin: "200px" });
 
@@ -42,7 +44,7 @@ export default function HomeConfiguratorPromo() {
           viewport={{ once: true }}
           className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-widest text-[#ffcc33] uppercase mb-8"
         >
-          Konfigurator 3D
+          {t('badge')}
         </motion.div>
         
         <motion.h2
@@ -52,7 +54,7 @@ export default function HomeConfiguratorPromo() {
           transition={{ delay: 0.1 }}
           className="text-5xl md:text-7xl font-semibold tracking-tighter text-white mb-6 max-w-4xl"
         >
-          Twój projekt. <span className="text-gray-500">W każdym wymiarze.</span>
+          {t('title')} <span className="text-gray-500">{t('subtitle')}</span>
         </motion.h2>
         
         <motion.p
@@ -62,7 +64,7 @@ export default function HomeConfiguratorPromo() {
           transition={{ delay: 0.2 }}
           className="text-xl text-gray-400 max-w-2xl font-light mb-16"
         >
-          Zbuduj idealną przestrzeń. Zmieniaj wymiary, kolory i warianty w czasie rzeczywistym używając naszego narzędzia 3D.
+          {t('description')}
         </motion.p>
       </div>
       
@@ -84,7 +86,7 @@ export default function HomeConfiguratorPromo() {
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1/2 h-1/3 bg-white/10 blur-md rounded-full"></div>
           
           <span className="relative z-10 drop-shadow-[0_2px_10px_rgba(255,255,255,0.2)] group-hover:text-[#ffcc33] transition-colors duration-300 whitespace-nowrap">
-            Przejdź do konfiguratora
+            {t('button')}
           </span>
         </Link>
       </motion.div>

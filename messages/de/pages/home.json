@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "FÜHRENDER HERSTELLER IN POLEN",
+    "titlePrefix": "Hersteller von Garagen, Toren, Gartenhäusern und Carports",
+    "titleBrand": "GMS System",
+    "description": "GMS System ist ein Unternehmen mit Leidenschaft und Engagement sowie langjähriger Markterfahrung. Als Hersteller von Stahlblechgaragen, Garagentoren, Industrieumzäunungen und Mülltonnenboxen bieten wir funktionale und ästhetische Lösungen für Eigenheime und Wohnanlagen. Überzeugen Sie sich selbst von höchster Qualität und Fachkompetenz!",
+    "configureBtn": "JETZT KONFIGURIEREN",
+    "realizationsBtn": "PROJEKTE ANSEHEN",
+    "categories": {
+      "garaze": "stahlgaragen",
+      "bramyGarazowe": "garagentore",
+      "altany": "mülltonnenboxen",
+      "wiaty": "stahl-carports",
+      "wygrodzenia": "industriezäune",
+      "oslony": "mülltonnen-verkleidungen",
+      "scianki": "trennwände",
+      "zielonyDach": "überdachungen mit gründach",
+      "drzwiPiwniczne": "kellertüren",
+      "bramySegmentowe": "sektionaltore",
+      "garazeSuperstrong": "superstrong garagen"
+    },
+    "callouts": {
+      "garaze": "STAHLGARAGEN",
+      "bramyGarazowe": "GARAGENTORE",
+      "altany": "MÜLLTONNENBOXEN",
+      "wiaty": "STAHL-CARPORTS",
+      "wygrodzenia": "INDUSTRIEZÄUNE",
+      "oslony": "MÜLLTONNEN-VERKLEIDUNGEN",
+      "scianki": "TRENNWÄNDE",
+      "zielonyDach": "GARAGE MIT GRÜNDACH",
+      "drzwiPiwniczne": "KELLERTÜREN",
+      "bramySegmentowe": "SEKTIONALTORE",
+      "garazeSuperstrong": "SUPERSTRONG GARAGEN"
+    }
+  },
+  "about": {
+    "badge": "Premium-Qualität",
+    "title": "Mit Leidenschaft geschaffen.",
+    "titleHighlight": "In der Praxis bewährt.",
+    "description": "Als Hersteller von Stahlgaragen, Toren, Zäunen und Mülltonnenboxen bieten wir funktionale Lösungen mit höchster Qualität.",
+    "facts": [
+      "Über 30 Jahre Erfahrung",
+      "Tausende realisierte Projekte",
+      "Lieferungen in ganz Europa",
+      "Lösungen für Häuser und Wohnsiedlungen"
+    ]
+  },
+  "categories": {
+    "badge": "Produktkategorien",
+    "title": "Unsere Produktion.",
+    "subtitle": "Wählen Sie die perfekte Lösung.",
+    "prevCategory": "Vorherige Kategorie",
+    "nextCategory": "Nächste Kategorie",
+    "items": {
+      "garaze": {
+        "title": "Stahlgaragen",
+        "description": "Langlebige und moderne Garagen für jedes Grundstück. Maßgeschneidert und individuell konfigurierbar."
+      },
+      "bramy": {
+        "title": "Garagentore",
+        "description": "Sichere Schwing- und Flügeltore, millimetergenau abgestimmt auf Ihre Garage."
+      },
+      "altany": {
+        "title": "Mülltonnenboxen",
+        "description": "Ästhetische und funktionale Einhausungen zur sauberen Strukturierung des Abfallbereichs."
+      },
+      "wiaty": {
+        "title": "Stahl-Carports",
+        "description": "Robuste Überdachungen für zuverlässigen Schutz vor jeder Witterung."
+      },
+      "wygrodzenia": {
+        "title": "Industriezäune",
+        "description": "Zuverlässige Schutz- und Trennsysteme für Lager- und Industrieanlagen."
+      },
+      "oslony": {
+        "title": "Mülltonnen-Verkleidungen",
+        "description": "Moderne Abdeckungen für mehr Ordnung und saubere Optik im Umfeld."
+      },
+      "scianki": {
+        "title": "Trennwände",
+        "description": "Praktische Systemtrennwände zur Einteilung von Lager- und Kellerräumen."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Vertriebsnetz",
+    "title": "Wo kaufen?",
+    "subtitle": "Kontaktieren Sie unseren Fachhändler vor Ort.",
+    "modalTitle": "Fachhändler",
+    "modalSubtitle": "Wenden Sie sich an Ihren regionalen Partner",
+    "selectedCountry": "Ausgewähltes Land",
+    "nameLabel": "Name (optional)",
+    "namePlaceholder": "Ihr Name",
+    "emailLabel": "E-Mail (erforderlich)",
+    "emailPlaceholder": "Ihre E-Mail-Adresse",
+    "interestLabel": "Was interessiert Sie?",
+    "submitBtn": "Kontaktanfrage senden",
+    "submitting": "Wird gesendet...",
+    "note": "Hinterlassen Sie Ihre Kontaktdaten – wir leiten Ihre Anfrage direkt an den zuständigen Händler weiter.",
+    "toastDeselect": "Wählen Sie \"Allgemeine Produktinformationen\" ab, um Kategorien zu wählen.",
+    "successTitle": "Erfolgreich versendet!",
+    "successGreeting": "Vielen Dank",
+    "successNotice": "Wir haben Ihre Anfrage weitergeleitet an den Partner in:",
+    "closeBtn": "Schließen",
+    "interests": {
+      "general": "Allgemeine Produktinformationen",
+      "garaze": "Stahlgaragen",
+      "bramy": "Garagentore",
+      "altany": "Mülltonnenboxen",
+      "wiaty": "Stahl-Carports",
+      "wygrodzenia": "Industriezäune",
+      "oslony": "Mülltonnen-Verkleidungen",
+      "scianki": "Trennwände"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D-Konfigurator",
+    "title": "Ihr Projekt.",
+    "subtitle": "In jeder Dimension.",
+    "description": "Entwerfen Sie Ihren idealen Raum. Passen Sie Maße, Farben und Varianten in Echtzeit mit unserem 3D-Tool an.",
+    "button": "Zum Konfigurator"
+  },
+  "storePromo": {
+    "badge": "Online-Shop",
+    "title": "Bequem einkaufen.",
+    "subtitle": "Direkt ab Werk.",
+    "description": "Bestellen Sie Carports, Torantriebe, Zubehör und Abschlussprofile direkt vom Hersteller mit voller Garantie.",
+    "boxTitle": "Komplettlösungen aus einer Hand",
+    "benefits": [
+      "Preise direkt vom Hersteller",
+      "Breites Zubehörsortiment",
+      "Schnelle Auftragsabwicklung",
+      "Sichere Online-Zahlung"
+    ],
+    "button": "Zum Online-Shop"
+  },
+  "b2b": {
+    "badge": "B2B-Partner",
+    "title": "Business-Bereich.",
+    "subtitle": "Materialien für Profis.",
+    "description": "Wir arbeiten eng mit Bauträgern, Architekten und Händlern zusammen. Bereitstellung aller CAD-Daten und technische Beratung.",
+    "distributor": {
+      "title": "Händler werden",
+      "description": "Treten Sie unserem europäischen Netzwerk bei und vertreiben Sie GMS System Produkte.",
+      "linkText": "Mehr erfahren"
+    },
+    "architect": {
+      "title": "Architekten-Zone",
+      "description": "DWG-Dateien, 3D-Modelle, technische Merkblätter und bauaufsichtliche Zulassungen.",
+      "linkText": "Dateien herunterladen"
+    },
+    "catalogs": {
+      "title": "Kataloge & Preislisten",
+      "description": "Aktuelle Produktkataloge und exklusive Konditionen für gewerbliche Partner.",
+      "linkText": "Kataloge einsehen"
+    },
+    "certificate": "Zertifizierte Produktqualität"
+  },
+  "blog": {
+    "badge": "Wissensdatenbank",
+    "title": "Neueste Beiträge.",
+    "subtitle": "Inspiration und Fachwissen.",
+    "buttonAll": "Alle Artikel",
+    "readArticle": "Artikel lesen",
+    "posts": [
+      {
+        "title": "Wie bereitet man den Untergrund für eine Stahlgarage richtig vor?",
+        "excerpt": "Das Fundament ist die Basis für jahrzehntelange Stabilität. Unser Ratgeber erklärt Schritt für Schritt.",
+        "date": "10. Sep. 2026",
+        "category": "Ratgeber"
+      },
+      {
+        "title": "Moderne Mülltonnenboxen in Wohnanlagen – Trends 2026",
+        "excerpt": "Ästhetik und Funktionalität vereint. Entdecken Sie aktuelle Referenzprojekte.",
+        "date": "28. Aug. 2026",
+        "category": "Referenzen"
+      },
+      {
+        "title": "Auswahl des passenden Schwingtorantriebs: Worauf achten?",
+        "excerpt": "Torautomatik steigert den Komfort. Wie Sie die passende Zugkraft richtig berechnen.",
+        "date": "15. Aug. 2026",
+        "category": "Wissen"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Unsere Referenzen.",
+    "subtitle": "Lassen Sie sich von europaweit realisierten Projekten inspirieren.",
+    "viewAll": "Gesamte Galerie ansehen",
+    "learnMore": "MEHR ERFAHREN",
+    "scrollLeft": "Nach links scrollen",
+    "scrollRight": "Nach rechts scrollen",
+    "items": {
+      "garaze": "Stahlgaragen",
+      "wiatyRowerowe": "Fahrradüberdachungen",
+      "wygrodzenia": "Industriezäune",
+      "wiatyOgrodowe": "Gartenüberdachungen",
+      "altany": "Mülltonnenboxen",
+      "bramySegmentowe": "Sektionaltore"
+    }
+  },
+  "cta": {
+    "title": "Bereit für eine",
+    "titleHighlight": "Veränderung?",
+    "description": "Entwerfen Sie Ihren Raum im 3D-Konfigurator oder fordern Sie ein kostenloses und unverbindliches Angebot unserer Experten an.",
+    "configBtn": "In 3D konfigurieren",
+    "contactBtn": "Kontakt aufnehmen"
+  }
+}

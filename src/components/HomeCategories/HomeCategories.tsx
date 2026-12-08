@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
 import { useRouter, Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 import { ArrowRight, Warehouse, DoorClosed, Home, Bike, Factory, Trash2, Grip, ChevronLeft, ChevronRight } from 'lucide-react';
 import ResponsiveAsset from '@/components/common/ResponsiveAsset';
 
@@ -20,59 +21,45 @@ const resolveMediaUrl = (url?: string) => {
   return `${CLOUDFRONT_URL}/_optimized/${cleanSrc}`;
 };
 
-const categories = [
+const categoryConfigs = [
   {
     id: 'garaze',
-    title: 'Garaże Stalowe',
-    description: 'Trwałe i nowoczesne garaże na każdą posesję. Możliwość pełnej personalizacji pod wymiar.',
     icon: Warehouse,
     link: '/garaze-stalowe',
     image: '/assets/images/hero_v2/Gemini_Generated_Image_i0gmgti0gmgti0gm.jpg',
   },
   {
     id: 'bramy',
-    title: 'Bramy Garażowe',
-    description: 'Bezpieczne bramy uchylne i dwuskrzydłowe, dopasowane do Twojego garażu.',
     icon: DoorClosed,
     link: '/bramy-garazowe',
     image: '/assets/images/hero_v2/Gemini_Generated_Image_xfvdj3xfvdj3xfvd.jpg',
   },
   {
     id: 'altany',
-    title: 'Altany śmietnikowe',
-    description: 'Estetyczne i funkcjonalne altany, dyskretnie maskujące przestrzeń odpadową.',
     icon: Home,
     link: '/altany-smietnikowe',
     image: '/assets/images/hero_v2/Gemini_Generated_Image_kpnzxlkpnzxlkpnz.jpg',
   },
   {
     id: 'wiaty',
-    title: 'Wiaty Stalowe',
-    description: 'Solidne zadaszenia chroniące przed warunkami atmosferycznymi.',
     icon: Bike,
     link: '/wiaty-stalowe',
     image: '/assets/images/hero_v2/Gemini_Generated_Image_hlah0bhlah0bhlah.jpg',
   },
   {
     id: 'wygrodzenia',
-    title: 'Wygrodzenia Przemysłowe',
-    description: 'Niezawodne systemy wygrodzeń idealne dla magazynów i obiektów przemysłowych.',
     icon: Factory,
     link: '/wygrodzenia-przemyslowe',
     image: '/assets/images/hero_v2/Gemini_Generated_Image_dz6mmddz6mmddz6m.jpg',
   },
   {
     id: 'oslony',
-    title: 'Osłony Śmietnikowe',
-    description: 'Nowoczesne osłony ułatwiające organizację i dbające o estetykę otoczenia.',
     icon: Trash2,
     link: '/oslony-smietnikowe',
     image: '/assets/images/hero_v2/Gemini_Generated_Image_m6asbvm6asbvm6as.jpg',
   },
   {
     id: 'scianki',
-    title: 'Ścianki Działowe',
-    description: 'Praktyczne rozwiązania do podziału przestrzeni magazynowych i piwnicznych.',
     icon: Grip,
     link: '/scianki-dzialowe',
     image: '/assets/images/hero_v2/Gemini_Generated_Image_45no145no145no14.jpg',
@@ -80,9 +67,16 @@ const categories = [
 ];
 
 export default function HomeCategories() {
+  const t = useTranslations('pages.home.categories');
   const router = useRouter();
   const sectionRef = useRef<HTMLElement>(null);
   const isInView = useInView(sectionRef, { amount: 0.2 });
+
+  const categories = categoryConfigs.map((cat) => ({
+    ...cat,
+    title: t(`items.${cat.id}.title`),
+    description: t(`items.${cat.id}.description`),
+  }));
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
   const [transitionState, setTransitionState] = useState<{ url: string, rect: DOMRect } | null>(null);
@@ -227,7 +221,7 @@ export default function HomeCategories() {
             viewport={{ once: true }}
             className="inline-flex items-center px-5 py-2 rounded-full bg-[#ffcc33]/10 border border-[#ffcc33]/20 text-xs font-bold tracking-widest text-[#ffcc33] uppercase mb-6 shadow-[0_0_30px_rgba(255,107,0,0.15)]"
           >
-            Kategorie Produktów
+            {t('badge')}
           </motion.div>
           <motion.h2
             initial={{ opacity: 0, y: 30 }}
@@ -236,9 +230,9 @@ export default function HomeCategories() {
             transition={{ delay: 0.1 }}
             className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-white max-w-4xl"
           >
-            Nasza produkcja. <br />
+            {t('title')} <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-gray-400 to-gray-600 font-medium">
-              Wybierz odpowiednie rozwiązanie.
+              {t('subtitle')}
             </span>
           </motion.h2>
         </div>
@@ -289,7 +283,7 @@ export default function HomeCategories() {
                   if (!isCenter && !isHidden) setCurrentIndex(i);
                 }}
               >
-                <div className={`w-full h-full relative rounded-[2rem] overflow-hidden group bg-[#0c0c0c] border transition-all duration-500 ${isCenter ? 'border-[#ffcc33]/30 shadow-[0_0_100px_rgba(255,204,51,0.1)]' : 'border-white/5 shadow-2xl'}`}>
+                <div className={`w-full h-full relative rounded-[2rem] overflow-hidden group bg-[#0c0c0c] border transition-all duration-500 ${isCenter ? 'border-[#ffcc33]/50 shadow-[0_0_110px_rgba(255,204,51,0.18)]' : 'border-white/5 shadow-2xl'}`}>
                   {/* We only wrap with Link if it's the center item so users don't accidentally navigate when trying to bring an item to center */}
                   <Link 
                     href={isCenter ? cat.link : '#'} 
@@ -309,20 +303,20 @@ export default function HomeCategories() {
                   >
                     
                     {/* Background Image */}
-                    <div className="absolute inset-0 w-full h-full overflow-hidden">
+                    <div className={`absolute inset-0 w-full h-full overflow-hidden transition-all duration-700 ease-out ${isCenter ? 'opacity-100 brightness-110 contrast-105 group-hover:scale-105 group-hover:brightness-115' : 'opacity-35 brightness-75'}`}>
                       <ResponsiveAsset
                         type="image"
                         src={cat.image}
                         alt={cat.title}
-                        className={`w-full h-full object-cover transition-transform duration-700 ease-out ${isCenter ? 'group-hover:scale-105 opacity-80 group-hover:opacity-100' : 'opacity-40'}`}
+                        className="w-full h-full object-cover"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/70 to-transparent" />
                     </div>
+                    <div className={`absolute inset-0 transition-opacity duration-500 ${isCenter ? 'bg-gradient-to-t from-[#050505]/95 via-[#050505]/30 via-40% to-transparent' : 'bg-gradient-to-t from-[#050505] via-[#050505]/75 to-[#050505]/30'}`} />
 
                     {/* Content */}
                     <div className="relative z-30 flex flex-col h-full justify-between p-6 md:p-8">
                       <div className="flex justify-between items-start w-full">
-                        <div className={`w-12 h-12 rounded-full backdrop-blur-md flex items-center justify-center transition-all duration-500 ${isCenter ? 'bg-white/10 border border-white/20 group-hover:bg-[#ffcc33]/20 group-hover:border-[#ffcc33]/50 group-hover:scale-110' : 'bg-black/20 border border-white/5'}`}>
+                        <div className={`w-12 h-12 rounded-full backdrop-blur-md flex items-center justify-center transition-all duration-500 ${isCenter ? 'bg-black/35 border border-white/25 group-hover:bg-[#ffcc33]/25 group-hover:border-[#ffcc33]/60 group-hover:scale-110' : 'bg-black/20 border border-white/5'}`}>
                           <cat.icon className={`w-5 h-5 transition-colors duration-300 ${isCenter ? 'text-white group-hover:text-[#ffcc33]' : 'text-gray-500'}`} />
                         </div>
                         {isCenter && (
@@ -333,14 +327,14 @@ export default function HomeCategories() {
                       </div>
 
                       <div className="flex flex-col gap-2">
-                        <h3 className={`text-2xl md:text-3xl font-bold tracking-tight transition-colors duration-300 ${isCenter ? 'text-white group-hover:text-[#ffcc33]' : 'text-gray-500'}`}>
+                        <h3 className={`text-2xl md:text-3xl font-bold tracking-tight transition-colors duration-300 drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)] ${isCenter ? 'text-white group-hover:text-[#ffcc33]' : 'text-gray-500'}`}>
                           {cat.title}
                         </h3>
                         {isCenter && (
                           <motion.p 
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
-                            className="text-gray-400 text-sm md:text-base font-light group-hover:text-gray-200 transition-colors duration-300"
+                            className="text-gray-200 text-sm md:text-base font-light group-hover:text-white transition-colors duration-300 drop-shadow-[0_1px_6px_rgba(0,0,0,0.8)]"
                           >
                             {cat.description}
                           </motion.p>
@@ -359,7 +353,7 @@ export default function HomeCategories() {
           <button 
             onClick={prevSlide} 
             className="hidden md:flex w-14 h-14 rounded-full border border-white/10 bg-white/5 items-center justify-center hover:bg-white/10 hover:border-white/20 hover:scale-105 transition-all text-white"
-            aria-label="Poprzednia kategoria"
+            aria-label={t('prevCategory')}
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
@@ -388,7 +382,7 @@ export default function HomeCategories() {
           <button 
             onClick={nextSlide} 
             className="hidden md:flex w-14 h-14 rounded-full border border-white/10 bg-white/5 items-center justify-center hover:bg-white/10 hover:border-white/20 hover:scale-105 transition-all text-white"
-            aria-label="Następna kategoria"
+            aria-label={t('nextCategory')}
           >
             <ChevronRight className="w-6 h-6" />
           </button>

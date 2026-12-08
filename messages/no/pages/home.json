@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LEDENDE PRODUSENT I POLEN",
+    "titlePrefix": "Produsent av garasjer, garasjeporter, lysthus og carporter",
+    "titleBrand": "GMS System",
+    "description": "GMS System bygger på kvalitet og dedikasjon med lang erfaring. Vi leverer solide og elegante stålkonstruksjoner for ethvert behov.",
+    "configureBtn": "KONFIGURER SELV",
+    "realizationsBtn": "SE PROSJEKTER",
+    "categories": {
+      "garaze": "stålgarasjer",
+      "bramyGarazowe": "garasjeporter",
+      "altany": "avfallshus",
+      "wiaty": "stålcarporter",
+      "wygrodzenia": "industrigjerder",
+      "oslony": "søppelskjul",
+      "scianki": "skillevegger",
+      "zielonyDach": "paviljonger med grønt tak",
+      "drzwiPiwniczne": "kjellerdører",
+      "bramySegmentowe": "leddporter",
+      "garazeSuperstrong": "superstrong garasjer"
+    },
+    "callouts": {
+      "garaze": "STÅLGARASJER",
+      "bramyGarazowe": "GARASJEPORTER",
+      "altany": "AVFALLSHUS",
+      "wiaty": "STÅLCARPORTER",
+      "wygrodzenia": "INDUSTRIGJERDER",
+      "oslony": "SØPPELSKJUL",
+      "scianki": "SKILLEVEGGER",
+      "zielonyDach": "GARASJE MED GRØNT TAK",
+      "drzwiPiwniczne": "KJELLERDØRER",
+      "bramySegmentowe": "LEDDPORTER",
+      "garazeSuperstrong": "SUPERSTRONG GARASJER"
+    }
+  },
+  "about": {
+    "badge": "Førsteklasses kvalitet",
+    "title": "Skapt med lidenskap.",
+    "titleHighlight": "Gjennomprøvd i praksis.",
+    "description": "Som produsent av stålgarasjer og porter tilbyr vi førsteklasses løsninger som varer.",
+    "facts": [
+      "Over 30 års erfaring",
+      "Tusenvis av fullførte prosjekter",
+      "Leveranser i hele Europa",
+      "Løsninger for boliger og borettslag"
+    ]
+  },
+  "categories": {
+    "badge": "Produktkategorier",
+    "title": "Vår produksjon.",
+    "subtitle": "Velg den perfekte løsningen.",
+    "prevCategory": "Forrige kategori",
+    "nextCategory": "Neste kategori",
+    "items": {
+      "garaze": {
+        "title": "Stålgarasjer",
+        "description": "Solide og moderne stålgarasjer tilpasset tøffe nordiske værforhold. Kan skreddersys på mål."
+      },
+      "bramy": {
+        "title": "Garasjeporter",
+        "description": "Sikre vippe- og tofløyede porter, presist tilpasset din garasje."
+      },
+      "altany": {
+        "title": "Avfallshus",
+        "description": "Estetiske og funksjonelle avfallshus som skjuler containere på en ryddig måte."
+      },
+      "wiaty": {
+        "title": "Stålcarporter",
+        "description": "Robuste overbygg som gir pålitelig beskyttelse for bil og utstyr året rundt."
+      },
+      "wygrodzenia": {
+        "title": "Industrigjerder",
+        "description": "Pålitelige modulære gjerde- og skilleveggsystemer for lagre og industri."
+      },
+      "oslony": {
+        "title": "Søppelskjul",
+        "description": "Moderne skjerming av avfallsdunker for renere og penere omgivelser."
+      },
+      "scianki": {
+        "title": "Skillevegger",
+        "description": "Praktiske modulvegger for inndeling av boder og kjellerarealer."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Distribusjonsnettverk",
+    "title": "Hvor kan du kjøpe?",
+    "subtitle": "Kontakt vår forhandler.",
+    "modalTitle": "Forhandler",
+    "modalSubtitle": "Ta kontakt med representanten for din region",
+    "selectedCountry": "Valgt land",
+    "nameLabel": "Navn (valgfritt)",
+    "namePlaceholder": "Ditt navn",
+    "emailLabel": "E-post (påkrevd)",
+    "emailPlaceholder": "Din e-postadresse",
+    "interestLabel": "Hva er du interessert i?",
+    "submitBtn": "Send henvendelse",
+    "submitting": "Sender...",
+    "note": "Legg igjen din kontaktinformasjon, så formidler vi den til vår lokale samarbeidspartner.",
+    "toastDeselect": "Fjern merkingen for \"Generell produktinformasjon\" for å velge kategorier.",
+    "successTitle": "Sendt inn!",
+    "successGreeting": "Takk",
+    "successNotice": "Vi har videreformidlet din forespørsel til forhandleren i:",
+    "closeBtn": "Lukk",
+    "interests": {
+      "general": "Generell produktinformasjon",
+      "garaze": "Stålgarasjer",
+      "bramy": "Garasjeporter",
+      "altany": "Avfallshus",
+      "wiaty": "Stålcarporter",
+      "wygrodzenia": "Industrigjerder",
+      "oslony": "Søppelskjul",
+      "scianki": "Skillevegger"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D-Konfigurator",
+    "title": "Ditt prosjekt.",
+    "subtitle": "I alle dimensjoner.",
+    "description": "Skap ditt ideelle bygg. Juster dimensjoner, farger og utstyr i sanntid med vårt 3D-verktøy.",
+    "button": "Gå til konfiguratoren"
+  },
+  "storePromo": {
+    "badge": "Nettbutikk",
+    "title": "Enkel bestilling.",
+    "subtitle": "Direkte fra produsenten.",
+    "description": "Bestill carporter, portmotorer og monteringsutstyr rett fra kilden med full garanti.",
+    "boxTitle": "Komplette løsninger på ett sted",
+    "benefits": [
+      "Priser direkte fra fabrikk",
+      "Omfattende tilbehørssortiment",
+      "Rask levering og oppfølging",
+      "Trygg og sikker nettbetaling"
+    ],
+    "button": "Gå til nettbutikken"
+  },
+  "b2b": {
+    "badge": "B2B-Partnere",
+    "title": "Bedriftsportal.",
+    "subtitle": "Ressurser for profesjonelle.",
+    "description": "Vi samarbeider med utbyggere, arkitekter og forhandlere. Full teknisk dokumentasjon og bistand.",
+    "distributor": {
+      "title": "Bli forhandler",
+      "description": "Bli en del av vårt europeiske nettverk og forhandle GMS System med markedsstøtte.",
+      "linkText": "Les mer"
+    },
+    "architect": {
+      "title": "Arkitekthjørnet",
+      "description": "DWG-tegninger, 3D-modeller, tekniske sertifikater og prosjekteringsunderlag.",
+      "linkText": "Last ned filer"
+    },
+    "catalogs": {
+      "title": "Kataloger og prislister",
+      "description": "Oppdaterte produktkataloger og forhandlerpriser for registrerte bedrifter.",
+      "linkText": "Se kataloger"
+    },
+    "certificate": "Sertifisert produktkvalitet"
+  },
+  "blog": {
+    "badge": "Kunnskapsbase",
+    "title": "Siste artikler.",
+    "subtitle": "Inspirasjon og fagkunnskap.",
+    "buttonAll": "Alle artikler",
+    "readArticle": "Les artikkel",
+    "posts": [
+      {
+        "title": "Hvordan forberede sålen for en stålgarasje riktig?",
+        "excerpt": "En solid betongplate er nøkkelen til stabilitet og lang levetid. Les vår trinnvise veiledning.",
+        "date": "10. sep. 2026",
+        "category": "Veiledning"
+      },
+      {
+        "title": "Moderne avfallshus for borettslag – trender for 2026",
+        "excerpt": "Design og orden i hverdagen. Se våre nyeste referanseprosjekter i Norden.",
+        "date": "28. aug. 2026",
+        "category": "Prosjekter"
+      },
+      {
+        "title": "Velge portåpner for vippeport: Hva bør du tenke på?",
+        "excerpt": "Automatisering gir økt komfort. Hvordan dimensjonere motorkraft i forhold til portvekt.",
+        "date": "15. aug. 2026",
+        "category": "Kunnskap"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Våre Prosjekter.",
+    "subtitle": "La deg inspirere av vellykkede leveranser hos våre kunder i hele Europa.",
+    "viewAll": "Se hele galleriet",
+    "learnMore": "LES MER",
+    "scrollLeft": "Rull til venstre",
+    "scrollRight": "Rull til høyre",
+    "items": {
+      "garaze": "Stålgarasjer",
+      "wiatyRowerowe": "Sykkeloverbygg",
+      "wygrodzenia": "Industrigjerder",
+      "wiatyOgrodowe": "Hageoverbygg",
+      "altany": "Avfallshus",
+      "bramySegmentowe": "Leddporter"
+    }
+  },
+  "cta": {
+    "title": "Klar for en",
+    "titleHighlight": "forandring?",
+    "description": "Tegn ditt bygg i 3D-konfiguratoren eller kontakt våre rådgivere for et uforpliktende pristilbud.",
+    "configBtn": "Konfigurer i 3D",
+    "contactBtn": "Kontakt oss"
+  }
+}

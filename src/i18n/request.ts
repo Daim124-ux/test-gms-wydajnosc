@@ -15,14 +15,15 @@ export default getRequestConfig(async ({ requestLocale }) => {
     // Explicit static imports for Next.js bundler
     const [
       common, navigation, footer, chat,
-      wiata, garaze
+      wiata, garaze, home
     ] = await Promise.all([
       import(`../../messages/${locale}/global/common.json`),
       import(`../../messages/${locale}/global/navigation.json`),
       import(`../../messages/${locale}/global/footer.json`),
       import(`../../messages/${locale}/global/chat.json`),
       import(`../../messages/${locale}/pages/system-dom/wiata-rowerowa.json`),
-      import(`../../messages/${locale}/pages/system-dom/garaze-stalowe.json`).catch(() => ({ default: {} }))
+      import(`../../messages/${locale}/pages/system-dom/garaze-stalowe.json`).catch(() => ({ default: {} })),
+      import(`../../messages/${locale}/pages/home.json`).catch(() => ({ default: {} }))
     ]);
 
     return {
@@ -35,6 +36,7 @@ export default getRequestConfig(async ({ requestLocale }) => {
           chat: chat.default
         },
         pages: {
+          home: home.default,
           'system-dom': {
             'wiata-rowerowa': wiata.default,
             'garaze-stalowe': garaze.default

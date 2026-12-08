@@ -1,0 +1,88 @@
+/* ==========================================================================
+   NATURAL ORGANIC LIQUID GLASS LANGUAGE TRANSITION
+   ========================================================================== */
+
+.liquid-trans-root {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999999;
+  pointer-events: none;
+  overflow: hidden;
+  user-select: none;
+  contain: strict;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.liquid-trans-root.is-fading-out {
+  opacity: 0;
+}
+
+/* 1. Old Content Snapshot Viewport (Clipped by Organic Fluid Wave) */
+.liquid-trans-snapshot-viewport {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  clip-path: url(#liquid-spill-clip);
+  -webkit-clip-path: url(#liquid-spill-clip);
+  will-change: clip-path;
+  transform: translateZ(0);
+}
+
+.liquid-trans-snapshot-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+/* 2. Liquid Glass Meniscus (Pure Optical Refraction Layer) */
+.liquid-wave-refraction {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 2;
+  clip-path: url(#liquid-meniscus-clip);
+  -webkit-clip-path: url(#liquid-meniscus-clip);
+  will-change: clip-path;
+  backdrop-filter: blur(8px) saturate(190%) contrast(104%);
+  -webkit-backdrop-filter: blur(8px) saturate(190%) contrast(104%);
+  filter: url(#lg-trans-dist);
+  background: rgba(255, 255, 255, 0.03);
+  transform: translateZ(0);
+}
+
+.dark .liquid-wave-refraction {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* 3. SVG Overlay for Meniscus Surface Tension Specular Highlights */
+.liquid-trans-svg-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 3;
+  overflow: visible;
+  transform: translateZ(0);
+}
+
+/* Hidden SVG definition container */
+.liquid-transition-svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}

@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LÍDER VÝROBY V POĽSKU",
+    "titlePrefix": "Výrobca garáží, garážových brán, altánkov a prístreškov",
+    "titleBrand": "GMS System",
+    "description": "GMS System je spoločnosť tvorená s vášňou a odhodlaním, s dlhoročnými skúsenosťami na trhu. Ponúkame funkčné a estetické oceľové riešenia pre rodinné domy aj obytné súbory.",
+    "configureBtn": "NAKONFIGURUJTE SI",
+    "realizationsBtn": "POZRIEŤ REALIZÁCIE",
+    "categories": {
+      "garaze": "oceľové garáže",
+      "bramyGarazowe": "garážové brány",
+      "altany": "prístrešky na odpad",
+      "wiaty": "oceľové prístrešky",
+      "wygrodzenia": "priemyselné oplotenia",
+      "oslony": "kryty na kontajnery",
+      "scianki": "deliace steny",
+      "zielonyDach": "altánky so zelenou strechou",
+      "drzwiPiwniczne": "pivničné dvere",
+      "bramySegmentowe": "sekčné brány",
+      "garazeSuperstrong": "garáže superstrong"
+    },
+    "callouts": {
+      "garaze": "OCEĽOVÉ GARÁŽE",
+      "bramyGarazowe": "GARÁŽOVÉ BRÁNY",
+      "altany": "PRÍSTREŠKY NA ODPAD",
+      "wiaty": "OCEĽOVÉ PRÍSTREŠKY",
+      "wygrodzenia": "PRIEMYSELNÉ OPLOTENIA",
+      "oslony": "KRYTY NA KONTAJNERY",
+      "scianki": "DELIACE STENY",
+      "zielonyDach": "GARÁŽ SO ZELENOU STRECHOU",
+      "drzwiPiwniczne": "PIVNIČNÉ DVERE",
+      "bramySegmentowe": "SEKČNÉ BRÁNY",
+      "garazeSuperstrong": "GARÁŽE SUPERSTRONG"
+    }
+  },
+  "about": {
+    "badge": "Prémiová kvalita",
+    "title": "Tvorený s vášňou.",
+    "titleHighlight": "Overené v praxi.",
+    "description": "Ako výrobca oceľových garáží, brán a oplotení ponúkame špičkové riešenia zvyšujúce bezpečnosť a estetiku.",
+    "facts": [
+      "Viac ako 30 rokov skúseností",
+      "Tisíce zrealizovaných projektov",
+      "Dodávky po celej Európe",
+      "Riešenia pre domy a sídliská"
+    ]
+  },
+  "categories": {
+    "badge": "Kategórie Produktov",
+    "title": "Naša výroba.",
+    "subtitle": "Vyberte si vhodné riešenie.",
+    "prevCategory": "Predchádzajúca kategória",
+    "nextCategory": "Nasledujúca kategória",
+    "items": {
+      "garaze": {
+        "title": "Oceľové Garáže",
+        "description": "Odolné a moderné garáže pre každý pozemok. Možnosť prispôsobenia rozmerov na mieru."
+      },
+      "bramy": {
+        "title": "Garážové Brány",
+        "description": "Bezpečné výklopné a dvojkrídlové brány navrhnuté pre vašu garáž."
+      },
+      "altany": {
+        "title": "Prístrešky na Odpad",
+        "description": "Estetické a funkčné prístrešky pre diskrétne a čisté uskladnenie kontajnerov."
+      },
+      "wiaty": {
+        "title": "Oceľové Prístrešky",
+        "description": "Robustné zastrešenia chrániace vozidlá a majetok pred poveternostnými vplyvmi."
+      },
+      "wygrodzenia": {
+        "title": "Priemyselné Oplotenia",
+        "description": "Spoľahlivé deliace a oplotovacie systémy pre sklady a priemyselné areály."
+      },
+      "oslony": {
+        "title": "Kryty na Kontajnery",
+        "description": "Moderné boxy zlepšujúce organizáciu odpadu a estetiku okolia."
+      },
+      "scianki": {
+        "title": "Deliace Steny",
+        "description": "Praktické modulárne priečky na predelenie skladov a pivničných priestorov."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Distribučná sieť",
+    "title": "Kde kúpiť?",
+    "subtitle": "Kontaktujte nášho regionálneho distribútora.",
+    "modalTitle": "Distribútor",
+    "modalSubtitle": "Spojte sa so zástupcom pre váš región",
+    "selectedCountry": "Vybraná krajina",
+    "nameLabel": "Meno (voliteľné)",
+    "namePlaceholder": "Vaše meno",
+    "emailLabel": "E-mail (povinné)",
+    "emailPlaceholder": "Váš e-mail",
+    "interestLabel": "O aké produkty máte záujem?",
+    "submitBtn": "Odoslať dopyt",
+    "submitting": "Odosiela sa...",
+    "note": "Zanechajte nám kontakt a my ho posunieme partnerovi, ktorý sa vám čoskoro ozve.",
+    "toastDeselect": "Zrušte označenie \"Všeobecné informácie\", aby ste si vybrali kategórie.",
+    "successTitle": "Úspešne odoslané!",
+    "successGreeting": "Ďakujeme",
+    "successNotice": "Posunuli sme vašu požiadavku distribútorovi v krajine:",
+    "closeBtn": "Zavrieť",
+    "interests": {
+      "general": "Všeobecné informácie o produktoch",
+      "garaze": "Oceľové Garáže",
+      "bramy": "Garážové Brány",
+      "altany": "Prístrešky na Odpad",
+      "wiaty": "Oceľové Prístrešky",
+      "wygrodzenia": "Priemyselné Oplotenia",
+      "oslony": "Kryty na Kontajnery",
+      "scianki": "Deliace Steny"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D Konfigurátor",
+    "title": "Váš projekt.",
+    "subtitle": "V každom rozmere.",
+    "description": "Navrhnite si ideálny priestor. Meňte rozmery, farby a varianty v reálnom čase pomocou nášho 3D nástroja.",
+    "button": "Spustiť konfigurátor"
+  },
+  "storePromo": {
+    "badge": "Online Obchod",
+    "title": "Pohodlný nákup.",
+    "subtitle": "Priamo od výrobcu.",
+    "description": "Objednávajte hotové prístrešky, pohony brán a príslušenstvo bez sprostredkovateľov a so zárukou.",
+    "boxTitle": "Hotové riešenia na jednom mieste",
+    "benefits": [
+      "Ceny priamo od výrobcu",
+      "Široká ponuka príslušenstva",
+      "Rýchle vybavenie objednávky",
+      "Bezpečné platby online"
+    ],
+    "button": "Prejsť do obchodu"
+  },
+  "b2b": {
+    "badge": "B2B Partneri",
+    "title": "Biznis zóna.",
+    "subtitle": "Materiály pre profesionálov.",
+    "description": "Spolupracujeme s developermi, architektmi a predajcami. Poskytujeme kompletné CAD podklady a poradenstvo.",
+    "distributor": {
+      "title": "Staňte sa distribútorom",
+      "description": "Pridajte sa k našej európskej sieti a ponúkajte produkty GMS System s marketingovou podporou.",
+      "linkText": "Zistiť viac"
+    },
+    "architect": {
+      "title": "Zóna pre architektov",
+      "description": "Výkresy DWG, 3D modely, technické špecifikácie a certifikáty pre projektovanie.",
+      "linkText": "Stiahnuť podklady"
+    },
+    "catalogs": {
+      "title": "Katalógy a cenníky",
+      "description": "Aktuálne produktové katalógy a veľkoobchodné cenníky pre obchodných partnerov.",
+      "linkText": "Zobraziť katalógy"
+    },
+    "certificate": "Certifikovaná kvalita výrobkov"
+  },
+  "blog": {
+    "badge": "Znalostná báza",
+    "title": "Najnovšie články.",
+    "subtitle": "Inšpirácie a odborné tipy.",
+    "buttonAll": "Všetky články",
+    "readArticle": "Čítať článok",
+    "posts": [
+      {
+        "title": "Ako správne pripraviť podklad pod plechovú garáž?",
+        "excerpt": "Kvalitná betónová doska je základom pre dlhú životnosť celej stavby. Prečítajte si náš návod.",
+        "date": "10. sept. 2026",
+        "category": "Návod"
+      },
+      {
+        "title": "Moderné prístrešky na odpad v obytných zónach – trendy 2026",
+        "excerpt": "Estetika a hygiena idú ruka v ruke. Predstavujeme najnovšie realizácie.",
+        "date": "28. aug. 2026",
+        "category": "Realizácie"
+      },
+      {
+        "title": "Výber pohonu pre výklopnú garážovú bránu: Na čo si dať pozor?",
+        "excerpt": "Automatizácia uľahčuje každodenný život. Ako správne zvoliť výkon podľa váhy krídla.",
+        "date": "15. aug. 2026",
+        "category": "Znalosti"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Naše Realizácie.",
+    "subtitle": "Inšpirujte sa projektmi našich zákazníkov z celej Európy.",
+    "viewAll": "Zobraziť celú galériu",
+    "learnMore": "ZISTIŤ VIAC",
+    "scrollLeft": "Posunúť doľava",
+    "scrollRight": "Posunúť doprava",
+    "items": {
+      "garaze": "Oceľové Garáže",
+      "wiatyRowerowe": "Cyklistické Prístrešky",
+      "wygrodzenia": "Priemyselné Oplotenia",
+      "wiatyOgrodowe": "Záhradné Prístrešky",
+      "altany": "Prístrešky na Odpad",
+      "bramySegmentowe": "Sekčné Brány"
+    }
+  },
+  "cta": {
+    "title": "Pripravení na",
+    "titleHighlight": "zmenu?",
+    "description": "Navrhnite si vlastný priestor v našom 3D konfigurátore alebo kontaktujte našich špecialistov pre bezplatnú ponuku.",
+    "configBtn": "Nakonfigurovať v 3D",
+    "contactBtn": "Kontaktujte nás"
+  }
+}

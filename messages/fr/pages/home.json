@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LEADER DE PRODUCTION EN POLOGNE",
+    "titlePrefix": "Fabricant de garages, portes de garage, abris et carports",
+    "titleBrand": "GMS System",
+    "description": "GMS System est une entreprise animée par la passion et l'engagement, avec une longue expérience sur le marché. En tant que fabricant de garages métalliques, portes de garage, clôtures et abris conteneurs, nous proposons des solutions esthétiques et fonctionnelles.",
+    "configureBtn": "CONFIGURER SUR MESURE",
+    "realizationsBtn": "VOIR LES RÉALISATIONS",
+    "categories": {
+      "garaze": "garages en acier",
+      "bramyGarazowe": "portes de garage",
+      "altany": "abris pour conteneurs",
+      "wiaty": "carports métalliques",
+      "wygrodzenia": "clôtures industrielles",
+      "oslony": "caches-poubelles",
+      "scianki": "cloisons de séparation",
+      "zielonyDach": "abris à toit végétalisé",
+      "drzwiPiwniczne": "portes de cave",
+      "bramySegmentowe": "portes sectionnelles",
+      "garazeSuperstrong": "garages superstrong"
+    },
+    "callouts": {
+      "garaze": "GARAGES EN ACIER",
+      "bramyGarazowe": "PORTES DE GARAGE",
+      "altany": "ABRIS CONTENEURS",
+      "wiaty": "CARPORTS EN ACIER",
+      "wygrodzenia": "CLÔTURES INDUSTRIELLES",
+      "oslony": "CACHES-POUBELLES",
+      "scianki": "CLOISONS DE SÉPARATION",
+      "zielonyDach": "GARAGE AVEC TOIT VERT",
+      "drzwiPiwniczne": "PORTES DE CAVE",
+      "bramySegmentowe": "PORTES SECTIONNELLES",
+      "garazeSuperstrong": "GARAGES SUPERSTRONG"
+    }
+  },
+  "about": {
+    "badge": "Qualité premium",
+    "title": "Créé avec passion.",
+    "titleHighlight": "Éprouvé sur le terrain.",
+    "description": "En tant que fabricant de garages, portes, clôtures et abris conteneurs, nous proposons des solutions fonctionnelles qui améliorent la sécurité.",
+    "facts": [
+      "Plus de 30 ans d'expérience",
+      "Des milliers de projets réalisés",
+      "Livraisons dans toute l'Europe",
+      "Solutions pour maisons et lotissements"
+    ]
+  },
+  "categories": {
+    "badge": "Catégories de Produits",
+    "title": "Notre production.",
+    "subtitle": "Choisissez la solution adaptée.",
+    "prevCategory": "Catégorie précédente",
+    "nextCategory": "Catégorie suivante",
+    "items": {
+      "garaze": {
+        "title": "Garages en Acier",
+        "description": "Garages durables et modernes pour tout type de terrain. Entièrement personnalisables sur mesure."
+      },
+      "bramy": {
+        "title": "Portes de Garage",
+        "description": "Portes basculantes et battantes hautement sécurisées, adaptées à votre garage."
+      },
+      "altany": {
+        "title": "Abris pour Conteneurs",
+        "description": "Abris esthétiques et fonctionnels, dissimulant discrètement les bacs à déchets."
+      },
+      "wiaty": {
+        "title": "Carports en Acier",
+        "description": "Auvents solides protégeant vos véhicules contre les intempéries."
+      },
+      "wygrodzenia": {
+        "title": "Clôtures Industrielles",
+        "description": "Systèmes de clôture fiables et robustes pour entrepôts et sites industriels."
+      },
+      "oslony": {
+        "title": "Caches-Poubelles",
+        "description": "Habillages design facilitant le tri et préservant l'esthétique des abords."
+      },
+      "scianki": {
+        "title": "Cloisons de Séparation",
+        "description": "Solutions modulaires pour compartimenter caves, remises et espaces de stockage."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Réseau de distribution",
+    "title": "Où acheter ?",
+    "subtitle": "Contactez notre distributeur local.",
+    "modalTitle": "Distributeur",
+    "modalSubtitle": "Contactez le représentant de votre région",
+    "selectedCountry": "Pays sélectionné",
+    "nameLabel": "Nom (facultatif)",
+    "namePlaceholder": "Votre nom",
+    "emailLabel": "E-mail (requis)",
+    "emailPlaceholder": "Votre adresse e-mail",
+    "interestLabel": "Quel produit vous intéresse ?",
+    "submitBtn": "Envoyer la demande",
+    "submitting": "Envoi en cours...",
+    "note": "Indiquez vos coordonnées, nous les transmettrons au partenaire qui vous recontactera rapidement.",
+    "toastDeselect": "Décochez \"Informations générales\" pour sélectionner des catégories précises.",
+    "successTitle": "Message envoyé avec succès !",
+    "successGreeting": "Merci",
+    "successNotice": "Votre demande a été transmise au distributeur pour le pays suivant :",
+    "closeBtn": "Fermer",
+    "interests": {
+      "general": "Informations générales sur les produits",
+      "garaze": "Garages en Acier",
+      "bramy": "Portes de Garage",
+      "altany": "Abris pour Conteneurs",
+      "wiaty": "Carports en Acier",
+      "wygrodzenia": "Clôtures Industrielles",
+      "oslony": "Caches-Poubelles",
+      "scianki": "Cloisons de Séparation"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "Configurateur 3D",
+    "title": "Votre projet.",
+    "subtitle": "Dans toutes ses dimensions.",
+    "description": "Concevez l'espace idéal. Ajustez dimensions, finitions et options en temps réel grâce à notre outil 3D immersif.",
+    "button": "Accéder au configurateur"
+  },
+  "storePromo": {
+    "badge": "Boutique en Ligne",
+    "title": "Achats simplifiés.",
+    "subtitle": "Directement du fabricant.",
+    "description": "Commandez carports, motorisations, accessoires et profilés directement chez le producteur avec garantie fabricant.",
+    "boxTitle": "Toutes nos solutions au même endroit",
+    "benefits": [
+      "Tarifs directs d'usine",
+      "Large choix d'accessoires",
+      "Expédition rapide des commandes",
+      "Paiements en ligne sécurisés"
+    ],
+    "button": "Visiter la boutique"
+  },
+  "b2b": {
+    "badge": "Partenaires B2B",
+    "title": "Espace Professionnels.",
+    "subtitle": "Ressources pour architectes et pros.",
+    "description": "Nous accompagnons promoteurs, architectes et distributeurs en fournissant plans techniques et expertise métier.",
+    "distributor": {
+      "title": "Devenir distributeur",
+      "description": "Rejoignez notre réseau européen et commercialisez les solutions GMS System avec un appui marketing complet.",
+      "linkText": "En savoir plus"
+    },
+    "architect": {
+      "title": "Espace Architectes",
+      "description": "Fichiers DWG, modélisations 3D, fiches techniques et homologations nécessaires à la conception.",
+      "linkText": "Télécharger les fichiers"
+    },
+    "catalogs": {
+      "title": "Catalogues & Tarifs",
+      "description": "Catalogues produits à jour et barèmes tarifaires dédiés aux partenaires d'affaires.",
+      "linkText": "Consulter les catalogues"
+    },
+    "certificate": "Qualité certifiée des produits"
+  },
+  "blog": {
+    "badge": "Base de connaissances",
+    "title": "Derniers articles.",
+    "subtitle": "Inspirations et conseils techniques.",
+    "buttonAll": "Tous les articles",
+    "readArticle": "Lire l'article",
+    "posts": [
+      {
+        "title": "Comment préparer convenablement le sol pour un garage métallique ?",
+        "excerpt": "La qualité de la dalle béton garantit la pérennité de votre garage. Suivez notre guide pratique.",
+        "date": "10 sept. 2026",
+        "category": "Guide"
+      },
+      {
+        "title": "Abris pour conteneurs modernes en copropriété – tendances 2026",
+        "excerpt": "Allier esthétique et propreté urbaine : zoom sur nos réalisations récentes en Europe.",
+        "date": "28 août 2026",
+        "category": "Réalisations"
+      },
+      {
+        "title": "Bien choisir sa motorisation pour porte basculante : nos conseils",
+        "excerpt": "L'automatisation facilite votre quotidien. Comment sélectionner la puissance adaptée au vantail.",
+        "date": "15 août 2026",
+        "category": "Conseils"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Nos Réalisations.",
+    "subtitle": "Inspirez-vous des aménagements réalisés chez nos clients en Europe.",
+    "viewAll": "Voir toute la galerie",
+    "learnMore": "EN SAVOIR PLUS",
+    "scrollLeft": "Faire défiler à gauche",
+    "scrollRight": "Faire défiler à droite",
+    "items": {
+      "garaze": "Garages en Acier",
+      "wiatyRowerowe": "Abris Vélos",
+      "wygrodzenia": "Clôtures Industrielles",
+      "wiatyOgrodowe": "Abris de Jardin",
+      "altany": "Abris Conteneurs",
+      "bramySegmentowe": "Portes Sectionnelles"
+    }
+  },
+  "cta": {
+    "title": "Prêt pour le",
+    "titleHighlight": "changement ?",
+    "description": "Concevez votre abri sur mesure dans le configurateur 3D ou contactez nos conseillers pour un devis gratuit et personnalisé.",
+    "configBtn": "Configurer en 3D",
+    "contactBtn": "Nous contacter"
+  }
+}

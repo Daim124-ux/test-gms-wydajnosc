@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "FØRENDE PRODUCENT I POLEN",
+    "titlePrefix": "Producent af garager, garageporte, pavilloner og carporte",
+    "titleBrand": "GMS System",
+    "description": "GMS System skaber innovative og funktionelle løsninger i stål med mange års erfaring. Vi leverer højeste kvalitet til private og erhverv.",
+    "configureBtn": "KONFIGURER EFTER BEHOV",
+    "realizationsBtn": "SE REALISERINGER",
+    "categories": {
+      "garaze": "stålgarager",
+      "bramyGarazowe": "garageporte",
+      "altany": "affaldsskure",
+      "wiaty": "stålcarporte",
+      "wygrodzenia": "industrihegn",
+      "oslony": "affaldsskjul",
+      "scianki": "skillevægge",
+      "zielonyDach": "grønne tagpavilloner",
+      "drzwiPiwniczne": "kælderdøre",
+      "bramySegmentowe": "ledhejseporte",
+      "garazeSuperstrong": "superstrong garager"
+    },
+    "callouts": {
+      "garaze": "STÅLGARAGER",
+      "bramyGarazowe": "GARAGEPORTE",
+      "altany": "AFFALDSSKURE",
+      "wiaty": "STÅLCARPORTE",
+      "wygrodzenia": "INDUSTRIHEGN",
+      "oslony": "AFFALDSSKJUL",
+      "scianki": "SKILLEVÆGGE",
+      "zielonyDach": "GARAGE MED GRØNT TAG",
+      "drzwiPiwniczne": "KÆLDERDØRE",
+      "bramySegmentowe": "LEDHEJSEPORTE",
+      "garazeSuperstrong": "SUPERSTRONG GARAGER"
+    }
+  },
+  "about": {
+    "badge": "Førsteklasses kvalitet",
+    "title": "Skabt med passion.",
+    "titleHighlight": "Afprøvet i praksis.",
+    "description": "Som producent af stålgarager og porte tilbyder vi funktionelle løsninger af højeste standard.",
+    "facts": [
+      "Over 30 års erfaring",
+      "Tusindvis af gennemførte projekter",
+      "Levering i hele Europa",
+      "Løsninger til boliger og boligforeninger"
+    ]
+  },
+  "categories": {
+    "badge": "Produktkategorier",
+    "title": "Vores produktion.",
+    "subtitle": "Vælg den rigtige løsning.",
+    "prevCategory": "Forrige kategori",
+    "nextCategory": "Næste kategori",
+    "items": {
+      "garaze": {
+        "title": "Stålgarager",
+        "description": "Holdbare og moderne stålgarager til enhver ejendom. Kan tilpasses fuldstændigt efter specialmål."
+      },
+      "bramy": {
+        "title": "Garageporte",
+        "description": "Sikre vippeporte og sidehængte porte, perfekt tilpasset din garage."
+      },
+      "altany": {
+        "title": "Affaldsskure",
+        "description": "Funktionelle og æstetiske affaldsskure, der diskret afskærmer affaldscontainere."
+      },
+      "wiaty": {
+        "title": "Stålcarporte",
+        "description": "Solide carporte og overdækninger til beskyttelse mod vind og vejr."
+      },
+      "wygrodzenia": {
+        "title": "Industrihegn",
+        "description": "Pålidelige skillevægge og hegnssystemer til lager- og industribygninger."
+      },
+      "oslony": {
+        "title": "Affaldsskjul",
+        "description": "Moderne inddækninger til containere, der skaber orden og flot udseende."
+      },
+      "scianki": {
+        "title": "Skillevægge",
+        "description": "Praktiske modulære skillevægge til opdeling af kælderrum og lagerarealer."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Distributionsnetværk",
+    "title": "Hvor kan du købe?",
+    "subtitle": "Kontakt vores forhandler.",
+    "modalTitle": "Forhandler",
+    "modalSubtitle": "Kontakt din regionale repræsentant",
+    "selectedCountry": "Valgt land",
+    "nameLabel": "Navn (valgfrit)",
+    "namePlaceholder": "Dit navn",
+    "emailLabel": "E-mail (påkrævet)",
+    "emailPlaceholder": "Din e-mailadresse",
+    "interestLabel": "Hvilke produkter interesserer dig?",
+    "submitBtn": "Send forespørgsel",
+    "submitting": "Sender...",
+    "note": "Efterlad dine kontaktoplysninger, og vi videresender dem til vores lokale partner, som kontakter dig.",
+    "toastDeselect": "Fravælg \"Generelle produktoplysninger\" for at vælge individuelle kategorier.",
+    "successTitle": "Sendt med succes!",
+    "successGreeting": "Tak",
+    "successNotice": "Vi har videresendt din henvendelse til forhandleren i:",
+    "closeBtn": "Luk",
+    "interests": {
+      "general": "Generelle produktoplysninger",
+      "garaze": "Stålgarager",
+      "bramy": "Garageporte",
+      "altany": "Affaldsskure",
+      "wiaty": "Stålcarporte",
+      "wygrodzenia": "Industrihegn",
+      "oslony": "Affaldsskjul",
+      "scianki": "Skillevægge"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D-Konfigurator",
+    "title": "Dit projekt.",
+    "subtitle": "I alle dimensioner.",
+    "description": "Byg dit ideelle uderum. Juster dimensioner, farver og tilvalg i realtid med vores 3D-værktøj.",
+    "button": "Gå til konfiguratoren"
+  },
+  "storePromo": {
+    "badge": "Online Webshop",
+    "title": "Nem bestilling.",
+    "subtitle": "Direkte fra fabrikken.",
+    "description": "Bestil carporte, portautomatik og tilbehør direkte fra producenten uden mellemmænd.",
+    "boxTitle": "Komplette løsninger ét sted",
+    "benefits": [
+      "Priser direkte fra producenten",
+      "Bredt udvalg af tilbehør",
+      "Hurtig ordrebehandling",
+      "Sikker onlinebetaling"
+    ],
+    "button": "Besøg webshoppen"
+  },
+  "b2b": {
+    "badge": "B2B-Partnere",
+    "title": "Erhvervszone.",
+    "subtitle": "Materialer til professionelle.",
+    "description": "Vi samarbejder med bygherrer, arkitekter og forhandlere. Fuld teknisk dokumentation og professionel rådgivning.",
+    "distributor": {
+      "title": "Bliv forhandler",
+      "description": "Bliv en del af vores europæiske distributionsnetværk med stærk markedsføringsstøtte.",
+      "linkText": "Læs mere"
+    },
+    "architect": {
+      "title": "Arkitektzonen",
+      "description": "DWG-tegninger, 3D-modeller, tekniske specifikationer og certificeringer til projektering.",
+      "linkText": "Download filer"
+    },
+    "catalogs": {
+      "title": "Kataloger og prislister",
+      "description": "Opdaterede produktkataloger og forhandlerpriser for erhvervskunder.",
+      "linkText": "Se kataloger"
+    },
+    "certificate": "Certificeret produktkvalitet"
+  },
+  "blog": {
+    "badge": "Vidensbase",
+    "title": "Seneste artikler.",
+    "subtitle": "Inspiration og faglig viden.",
+    "buttonAll": "Alle artikler",
+    "readArticle": "Læs artikel",
+    "posts": [
+      {
+        "title": "Hvordan forbereder du fundamentet til en stålgarage korrekt?",
+        "excerpt": "Et plant og solidt betonfundament sikrer garagens lange levetid. Læs vores guide.",
+        "date": "10. sep. 2026",
+        "category": "Guide"
+      },
+      {
+        "title": "Moderne affaldsskure i boligforeninger – trends for 2026",
+        "excerpt": "Æstetik og funktionalitet i flot forening. Se vores nyeste europæiske referencer.",
+        "date": "28. aug. 2026",
+        "category": "Referencer"
+      },
+      {
+        "title": "Valg af automatik til vippeporte: Hvad bør du overveje?",
+        "excerpt": "Portautomatik giver høj komfort. Sådan vælger du den rette trækkraft til porten.",
+        "date": "15. aug. 2026",
+        "category": "Viden"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Vores Projekter.",
+    "subtitle": "Få inspiration fra vellykkede projekter leveret til kunder i hele Europa.",
+    "viewAll": "Se hele galleriet",
+    "learnMore": "LÆS MERE",
+    "scrollLeft": "Rul til venstre",
+    "scrollRight": "Rul til højre",
+    "items": {
+      "garaze": "Stålgarager",
+      "wiatyRowerowe": "Cykeloverdækninger",
+      "wygrodzenia": "Industrihegn",
+      "wiatyOgrodowe": "Haveoverdækninger",
+      "altany": "Affaldsskure",
+      "bramySegmentowe": "Ledhejseporte"
+    }
+  },
+  "cta": {
+    "title": "Klar til en",
+    "titleHighlight": "forandring?",
+    "description": "Design din konstruktion i 3D-konfiguratoren eller kontakt vores rådgivere for et uforpligtende tilbud.",
+    "configBtn": "Konfigurer i 3D",
+    "contactBtn": "Kontakt os"
+  }
+}

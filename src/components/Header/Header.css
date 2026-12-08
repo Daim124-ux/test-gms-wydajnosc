@@ -201,10 +201,10 @@ body.nav-lock {
 }
 
 .language-switcher__menu button > span:first-child {
-  color: #7a7f86;
-  font-size: 9px;
-  font-weight: 780;
-  letter-spacing: 0.08em;
+  font-size: 15px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
 }
 
 .desktop-nav {
@@ -1205,12 +1205,20 @@ body.nav-lock {
     font-size: 11px;
   }
 
+  .language-switcher {
+    position: relative;
+    transform: none;
+    margin-top: 4px;
+  }
+
   .language-switcher__menu {
-    position: fixed;
-    top: 77px;
-    right: 12px;
-    left: 12px;
-    width: auto;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: -20px;
+    right: auto;
+    width: 220px;
+    max-width: calc(100vw - 32px);
+    z-index: 1000;
   }
 
   .site-header__bar,

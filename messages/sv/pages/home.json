@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LEDANDE TILLVERKARE I POLEN",
+    "titlePrefix": "Tillverkare av garage, garageportar, lusthus och carports",
+    "titleBrand": "GMS System",
+    "description": "GMS System bygger på passion och gedigen erfarenhet. Vi erbjuder slitstarka och estetiska stållösningar för villor och bostadsområden.",
+    "configureBtn": "KONFIGURERA SJÄLV",
+    "realizationsBtn": "SE REFERENSER",
+    "categories": {
+      "garaze": "stålgarage",
+      "bramyGarazowe": "garageportar",
+      "altany": "miljöhus",
+      "wiaty": "stålcarports",
+      "wygrodzenia": "industristängsel",
+      "oslony": "sopkärlsskydd",
+      "scianki": "skiljeväggar",
+      "zielonyDach": "paviljonger med sedumtak",
+      "drzwiPiwniczne": "källardörrar",
+      "bramySegmentowe": "takskjutportar",
+      "garazeSuperstrong": "superstrong garage"
+    },
+    "callouts": {
+      "garaze": "STÅLGARAGE",
+      "bramyGarazowe": "GARAGEPORTAR",
+      "altany": "MILJÖHUS",
+      "wiaty": "STÅLCARPORTS",
+      "wygrodzenia": "INDUSTRISTÄNGSEL",
+      "oslony": "SOPKÄRLSSKYDD",
+      "scianki": "SKILJEVÄGGAR",
+      "zielonyDach": "GARAGE MED SEDUMTAK",
+      "drzwiPiwniczne": "KÄLLARDÖRRAR",
+      "bramySegmentowe": "TAKSKJUTPORTAR",
+      "garazeSuperstrong": "SUPERSTRONG GARAGE"
+    }
+  },
+  "about": {
+    "badge": "Premiumkvalitet",
+    "title": "Skapad med passion.",
+    "titleHighlight": "Beprövad i verkligheten.",
+    "description": "Som tillverkare av stålgarage och portar levererar vi hållbara lösningar av högsta klass.",
+    "facts": [
+      "Över 30 års erfarenhet",
+      "Tusentals genomförda projekt",
+      "Leveranser i hela Europa",
+      "Lösningar för villor och bostadsrättsföreningar"
+    ]
+  },
+  "categories": {
+    "badge": "Produktkategorier",
+    "title": "Vår tillverkning.",
+    "subtitle": "Välj rätt lösning för dina behov.",
+    "prevCategory": "Föregående kategori",
+    "nextCategory": "Nästa kategori",
+    "items": {
+      "garaze": {
+        "title": "Stålgarage",
+        "description": "Hållbara och moderna stålgarage för alla tomter. Kan måttanpassas helt efter dina önskemål."
+      },
+      "bramy": {
+        "title": "Garageportar",
+        "description": "Säkra vipportar och slagportar anpassade för ditt garage."
+      },
+      "altany": {
+        "title": "Miljöhus",
+        "description": "Funktionella och snygga miljöhus som smidigt döljer sopkärl och återvinningsstationer."
+      },
+      "wiaty": {
+        "title": "Stålcarports",
+        "description": "Rejäla carports och skärmtak som skyddar fordon och egendom mot väder och vind."
+      },
+      "wygrodzenia": {
+        "title": "Industristängsel",
+        "description": "Pålitliga inhägnader och avskiljare för lagerlokaler och industriområden."
+      },
+      "oslony": {
+        "title": "Sopkärlsskydd",
+        "description": "Moderna inkapslingar som skapar ordning och en renare närmiljö."
+      },
+      "scianki": {
+        "title": "Skiljeväggar",
+        "description": "Praktiska sektionsväggar för att dela av förråd och källarutrymmen."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Distributionsnätverk",
+    "title": "Var kan du köpa?",
+    "subtitle": "Kontakta vår återförsäljare.",
+    "modalTitle": "Återförsäljare",
+    "modalSubtitle": "Kontakta representanten för din region",
+    "selectedCountry": "Valt land",
+    "nameLabel": "Namn (valfritt)",
+    "namePlaceholder": "Ditt namn",
+    "emailLabel": "E-post (obligatoriskt)",
+    "emailPlaceholder": "Din e-postadress",
+    "interestLabel": "Vad är du intresserad av?",
+    "submitBtn": "Skicka förfrågan",
+    "submitting": "Skickar...",
+    "note": "Lämna dina kontaktuppgifter så vidarebefordrar vi dem till vår lokala samarbetspartner.",
+    "toastDeselect": "Avmarkera \"Allmän produktinformation\" för att välja kategorier.",
+    "successTitle": "Skickat utan problem!",
+    "successGreeting": "Tack",
+    "successNotice": "Vi har vidarebefordrat din förfrågan till återförsäljaren i:",
+    "closeBtn": "Stäng",
+    "interests": {
+      "general": "Allmän produktinformation",
+      "garaze": "Stålgarage",
+      "bramy": "Garageportar",
+      "altany": "Miljöhus",
+      "wiaty": "Stålcarports",
+      "wygrodzenia": "Industristängsel",
+      "oslony": "Sopkärlsskydd",
+      "scianki": "Skiljeväggar"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D-Konfigurator",
+    "title": "Ditt projekt.",
+    "subtitle": "I varje dimension.",
+    "description": "Skapa din perfekta byggnad. Ändra mått, kulörer och tillval i realtid med vårt 3D-verktyg.",
+    "button": "Öppna konfiguratorn"
+  },
+  "storePromo": {
+    "badge": "Webbutik",
+    "title": "Smidiga inköp.",
+    "subtitle": "Direkt från tillverkaren.",
+    "description": "Beställ carports, portmotorer och tillbehör direkt från fabriken med full garanti.",
+    "boxTitle": "Färdiga lösningar samlade på ett ställe",
+    "benefits": [
+      "Priser direkt från fabriken",
+      "Stort utbud av tillbehör",
+      "Snabb orderhantering",
+      "Trygga och säkra onlinebetalningar"
+    ],
+    "button": "Gå till webbutiken"
+  },
+  "b2b": {
+    "badge": "B2B-Partners",
+    "title": "Företagszon.",
+    "subtitle": "Material för professionella.",
+    "description": "Vi samarbetar med exploatörer, arkitekter och återförsäljare. Komplett CAD-underlag och rådgivning.",
+    "distributor": {
+      "title": "Bli återförsäljare",
+      "description": "Gå med i vårt europeiska nätverk och sälj GMS System produkter med vårt marknadsstöd.",
+      "linkText": "Läs mer"
+    },
+    "architect": {
+      "title": "Arkitekthörnan",
+      "description": "DWG-ritningar, 3D-modeller, tekniska specifikationer och typgodkännanden.",
+      "linkText": "Ladda ner filer"
+    },
+    "catalogs": {
+      "title": "Kataloger och prislistor",
+      "description": "Aktuella produktkataloger och återförsäljarpriser för registrerade företag.",
+      "linkText": "Bläddra i kataloger"
+    },
+    "certificate": "Certifierad produktkvalitet"
+  },
+  "blog": {
+    "badge": "Kunskapsbank",
+    "title": "Senaste artiklarna.",
+    "subtitle": "Inspiration och specialistkunskap.",
+    "buttonAll": "Alla artiklar",
+    "readArticle": "Läs artikel",
+    "posts": [
+      {
+        "title": "Hur förbereder man grunden för ett stålgarage på rätt sätt?",
+        "excerpt": "En väl gjuten betongplatta är avgörande för konstruktionens hållbarhet. Läs vår guide.",
+        "date": "10 sep. 2026",
+        "category": "Guide"
+      },
+      {
+        "title": "Moderna miljöhus för bostadsrättsföreningar – trender 2026",
+        "excerpt": "Estetik och funktionalitet i harmoni. Se våra senaste referensobjekt.",
+        "date": "28 aug. 2026",
+        "category": "Projekt"
+      },
+      {
+        "title": "Att välja garageportsöppnare till vipport: Vad ska man tänka på?",
+        "excerpt": "Portautomatik underlättar vardagen. Så väljer du rätt dragkraft för din port.",
+        "date": "15 aug. 2026",
+        "category": "Kunskap"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Våra Referenser.",
+    "subtitle": "Låt dig inspireras av projekt vi utfört åt kunder över hela Europa.",
+    "viewAll": "Se hela galleriet",
+    "learnMore": "LÄS MER",
+    "scrollLeft": "Scrolla vänster",
+    "scrollRight": "Scrolla höger",
+    "items": {
+      "garaze": "Stålgarage",
+      "wiatyRowerowe": "Cykelgarage",
+      "wygrodzenia": "Industristängsel",
+      "wiatyOgrodowe": "Trädgårdsskärmtak",
+      "altany": "Miljöhus",
+      "bramySegmentowe": "Takskjutportar"
+    }
+  },
+  "cta": {
+    "title": "Redo för en",
+    "titleHighlight": "förändring?",
+    "description": "Skapa din byggnad i vår 3D-konfigurator eller kontakta våra rådgivare för en kostnadsfri offert.",
+    "configBtn": "Konfigurera i 3D",
+    "contactBtn": "Kontakta oss"
+  }
+}

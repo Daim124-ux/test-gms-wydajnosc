@@ -3,39 +3,21 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from '@/i18n/navigation';
-import { ArrowRight, Calendar, User } from 'lucide-react';
-
-const mockPosts = [
-  {
-    id: 1,
-    title: 'Jak odpowiednio przygotować podłoże pod garaż blaszany?',
-    excerpt: 'Prawidłowe przygotowanie wylewki to klucz do długowieczności garażu. Zobacz nasz poradnik.',
-    date: '10 Wrz 2026',
-    author: 'Zespół GMS',
-    category: 'Poradnik',
-    link: '/blog/jak-przygotowac-podloze'
-  },
-  {
-    id: 2,
-    title: 'Nowoczesne wiaty śmietnikowe na osiedlach – trendy 2026',
-    excerpt: 'Estetyka i funkcjonalność idą w parze. Przedstawiamy najnowsze realizacje.',
-    date: '28 Sie 2026',
-    author: 'Zespół GMS',
-    category: 'Realizacje',
-    link: '/blog/nowoczesne-wiaty-smietnikowe'
-  },
-  {
-    id: 3,
-    title: 'Wybór napędu do bramy uchylnej. Na co zwrócić uwagę?',
-    excerpt: 'Automatyka bramowa ułatwia życie. Jak dobrać odpowiedni silnik do ciężaru bramy.',
-    date: '15 Sie 2026',
-    author: 'Zespół GMS',
-    category: 'Wiedza',
-    link: '/blog/wybor-napedu-do-bramy'
-  }
-];
+import { useTranslations } from 'next-intl';
+import { ArrowRight, Calendar } from 'lucide-react';
 
 export default function HomeBlogPreview() {
+  const t = useTranslations('pages.home.blog');
+
+  const posts = [0, 1, 2].map((i) => ({
+    id: i + 1,
+    title: t(`posts.${i}.title`),
+    excerpt: t(`posts.${i}.excerpt`),
+    date: t(`posts.${i}.date`),
+    category: t(`posts.${i}.category`),
+    link: i === 0 ? '/blog/jak-przygotowac-podloze' : i === 1 ? '/blog/nowoczesne-wiaty-smietnikowe' : '/blog/wybor-napedu-do-bramy',
+  }));
+
   return (
     <section className="relative w-full py-32 bg-[#050505] overflow-hidden flex flex-col items-center border-t border-white/5">
       
@@ -47,7 +29,7 @@ export default function HomeBlogPreview() {
           viewport={{ once: true }}
           className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-widest text-[#ffcc33] uppercase mb-8"
         >
-          Baza wiedzy
+          {t('badge')}
         </motion.div>
 
         <div className="w-full flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
@@ -59,7 +41,7 @@ export default function HomeBlogPreview() {
             className="max-w-2xl text-left"
           >
             <h2 className="text-5xl md:text-7xl font-semibold tracking-tighter text-white mb-6">
-              Ostatnie wpisy. <span className="text-gray-500">Inspiracje i wiedza.</span>
+              {t('title')} <span className="text-gray-500">{t('subtitle')}</span>
             </h2>
           </motion.div>
 
@@ -74,14 +56,14 @@ export default function HomeBlogPreview() {
               prefetch={false}
               className="inline-flex items-center px-6 py-3 rounded-full bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 transition-colors group"
             >
-              Wszystkie artykuły
+              {t('buttonAll')}
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
             </Link>
           </motion.div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
-          {mockPosts.map((post, idx) => (
+          {posts.map((post, idx) => (
             <motion.div
               key={post.id}
               initial={{ opacity: 0, y: 30 }}
@@ -120,7 +102,7 @@ export default function HomeBlogPreview() {
                     prefetch={false}
                     className="inline-flex items-center text-sm font-semibold text-[#ffcc33] uppercase tracking-wider group-hover:text-[#ffe066]"
                   >
-                    Czytaj artykuł
+                    {t('readArticle')}
                     <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-2 transition-transform duration-300" />
                   </Link>
                 </div>

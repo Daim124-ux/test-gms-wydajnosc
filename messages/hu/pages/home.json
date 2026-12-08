@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "GYÁRTÁSI PIACVEZETŐ LENGYELORSZÁGBAN",
+    "titlePrefix": "Garázsok, garázskapuk, pavilonok és előtetők gyártója",
+    "titleBrand": "GMS System",
+    "description": "A GMS System elhivatottsággal és szakértelemmel, sokéves piaci tapasztalattal rendelkező gyártó. Esztétikus és prémium minőségű megoldásokat kínálunk ingatlanok és lakóparkok számára.",
+    "configureBtn": "EGYÉNI KONFIGURÁCIÓ",
+    "realizationsBtn": "MEGVALÓSÍTÁSOK",
+    "categories": {
+      "garaze": "acélgarázsok",
+      "bramyGarazowe": "garázskapuk",
+      "altany": "hulladéktárolók",
+      "wiaty": "acél előtetők",
+      "wygrodzenia": "ipari kerítések",
+      "oslony": "kukatároló burkolatok",
+      "scianki": "válaszfalak",
+      "zielonyDach": "zöldtetős pavilonok",
+      "drzwiPiwniczne": "pinceajtók",
+      "bramySegmentowe": "szekcionált kapuk",
+      "garazeSuperstrong": "superstrong garázsok"
+    },
+    "callouts": {
+      "garaze": "ACÉLGARÁZSOK",
+      "bramyGarazowe": "GARÁZSKAPUK",
+      "altany": "HULLADÉKTÁROLÓK",
+      "wiaty": "ACÉL ELŐTETŐK",
+      "wygrodzenia": "IPARI KERÍTÉSEK",
+      "oslony": "KUKATÁROLÓ BURKOLATOK",
+      "scianki": "VÁLASZFALAK",
+      "zielonyDach": "ZÖLDTETŐS GARÁZS",
+      "drzwiPiwniczne": "PINCEAJTÓK",
+      "bramySegmentowe": "SZEKCIONÁLT KAPUK",
+      "garazeSuperstrong": "SUPERSTRONG GARÁZSOK"
+    }
+  },
+  "about": {
+    "badge": "Prémium minőség",
+    "title": "Szenvedéllyel alkotva.",
+    "titleHighlight": "A gyakorlatban bizonyított.",
+    "description": "Acélgarázsok, kapuk és hulladéktárolók gyártójaként biztonságos és funkcionális megoldásokat biztosítunk.",
+    "facts": [
+      "Több mint 30 év tapasztalat",
+      "Több ezer megvalósított projekt",
+      "Szállítás Európa-szerte",
+      "Megoldások otthonok és lakóparkok számára"
+    ]
+  },
+  "categories": {
+    "badge": "Termékkategóriák",
+    "title": "Termékeink.",
+    "subtitle": "Válassza ki a tökéletes megoldást.",
+    "prevCategory": "Előző kategória",
+    "nextCategory": "Következő kategória",
+    "items": {
+      "garaze": {
+        "title": "Acélgarázsok",
+        "description": "Tartós és modern garázsok minden ingatlanhoz. Teljesen egyedi méretre szabható kivitel."
+      },
+      "bramy": {
+        "title": "Garázskapuk",
+        "description": "Biztonságos billenő és kétszárnyú kapuk, pontosan az Ön garázsára méretezve."
+      },
+      "altany": {
+        "title": "Hulladéktárolók",
+        "description": "Esztétikus és funkcionális tárolók a hulladékgyűjtő edények kulturált elrejtésére."
+      },
+      "wiaty": {
+        "title": "Acél Előtetők",
+        "description": "Masszív gépkocsibeállók és előtetők az időjárás elleni védelemhez."
+      },
+      "wygrodzenia": {
+        "title": "Ipari Kerítések",
+        "description": "Megbízható térelválasztó rendszerek raktárak és ipari létesítmények számára."
+      },
+      "oslony": {
+        "title": "Kukatároló Burkolatok",
+        "description": "Modern burkolatok a környezet rendezett és tiszta megjelenéséért."
+      },
+      "scianki": {
+        "title": "Válaszfalak",
+        "description": "Praktikus moduláris falak pincehelyiségek és raktárrekeszek leválasztásához."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Értékesítési hálózat",
+    "title": "Hol vásárolhat?",
+    "subtitle": "Lépjen kapcsolatba forgalmazónkkal.",
+    "modalTitle": "Forgalmazó",
+    "modalSubtitle": "Vegye fel a kapcsolatot a helyi képviselettel",
+    "selectedCountry": "Kiválasztott ország",
+    "nameLabel": "Név (opcionális)",
+    "namePlaceholder": "Az Ön neve",
+    "emailLabel": "E-mail cím (kötelező)",
+    "emailPlaceholder": "Az Ön e-mail címe",
+    "interestLabel": "Mely termékek érdeklik?",
+    "submitBtn": "Ajánlatkérés küldése",
+    "submitting": "Küldés folyamatban...",
+    "note": "Hagyja meg elérhetőségeit, és továbbítjuk partnerünknek, aki hamarosan felveszi Önnel a kapcsolatot.",
+    "toastDeselect": "Kérjük, törölje az \"Általános információk\" kijelölését a kategóriák választásához.",
+    "successTitle": "Sikeresen elküldve!",
+    "successGreeting": "Köszönjük",
+    "successNotice": "Továbbítottuk megkeresését a forgalmazóhoz az alábbi országban:",
+    "closeBtn": "Bezárás",
+    "interests": {
+      "general": "Általános termékinformációk",
+      "garaze": "Acélgarázsok",
+      "bramy": "Garázskapuk",
+      "altany": "Hulladéktárolók",
+      "wiaty": "Acél Előtetők",
+      "wygrodzenia": "Ipari Kerítések",
+      "oslony": "Kukatároló Burkolatok",
+      "scianki": "Válaszfalak"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D Konfigurátor",
+    "title": "Az Ön projektje.",
+    "subtitle": "Minden dimenzióban.",
+    "description": "Tervezze meg álmai építményét. Módosítsa a méreteket, színeket és opciókat valós időben 3D eszközünkkel.",
+    "button": "Konfigurátor megnyitása"
+  },
+  "storePromo": {
+    "badge": "Online Webáruház",
+    "title": "Kényelmes vásárlás.",
+    "subtitle": "Közvetlenül a gyártótól.",
+    "description": "Rendeljen előtetőket, kapumozgató motorokat és kiegészítőket közvetlenül a forrástól, teljes garanciával.",
+    "boxTitle": "Minden megoldás egy helyen",
+    "benefits": [
+      "Közvetlen gyártói árak",
+      "Széles tartozékválaszték",
+      "Gyors rendelésteljesítés",
+      "Biztonságos online fizetés"
+    ],
+    "button": "Ugrás a webáruházba"
+  },
+  "b2b": {
+    "badge": "B2B Partnerek",
+    "title": "Üzleti Zóna.",
+    "subtitle": "Anyagok szakemberek számára.",
+    "description": "Együttműködünk beruházókkal, építészekkel és kereskedőkkel. Teljes körű CAD dokumentációt biztosítunk.",
+    "distributor": {
+      "title": "Legyen a forgalmazónk",
+      "description": "Csatlakozzon nemzetközi hálózatunkhoz és értékesítse a GMS System termékeket marketingtámogatással.",
+      "linkText": "Tudjon meg többet"
+    },
+    "architect": {
+      "title": "Építész Zóna",
+      "description": "DWG tervek, 3D modellek, műszaki specifikációk és engedélyek a tervezési folyamatokhoz.",
+      "linkText": "Anyagok letöltése"
+    },
+    "catalogs": {
+      "title": "Katalógusok és árlisták",
+      "description": "Aktuális termékkatalógusok és partneri árak ellenőrzött üzleti ügyfeleknek.",
+      "linkText": "Katalógusok megtekintése"
+    },
+    "certificate": "Tanúsított termékminőség"
+  },
+  "blog": {
+    "badge": "Tudástár",
+    "title": "Legfrissebb bejegyzések.",
+    "subtitle": "Inspiráció és szakmai tanácsok.",
+    "buttonAll": "Összes cikk",
+    "readArticle": "Cikk elolvasása",
+    "posts": [
+      {
+        "title": "Hogyan készítsük elő az alapozást egy lemezgarázshoz?",
+        "excerpt": "A stabil betonalap a hosszú élettartam garanciája. Ismerje meg szakértői útmutatónkat.",
+        "date": "2026. szept. 10.",
+        "category": "Útmutató"
+      },
+      {
+        "title": "Modern hulladéktárolók lakóparkok számára – 2026-os trendek",
+        "excerpt": "Esztétika és higiénia kéz a kézben. Bemutatjuk legújabb európai megvalósításainkat.",
+        "date": "2026. aug. 28.",
+        "category": "Projektek"
+      },
+      {
+        "title": "Billenőkapu motor kiválasztása: Mire érdemes figyelni?",
+        "excerpt": "A kapumozgató kényelmesebbé teszi a mindennapokat. Hogyan válasszunk megfelelő motorteljesítményt.",
+        "date": "2026. aug. 15.",
+        "category": "Tudástár"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Referenciáink.",
+    "subtitle": "Merítsen ihletet ügyfeleink Európa-szerte megvalósított projektjeiből.",
+    "viewAll": "Teljes galéria megtekintése",
+    "learnMore": "TUDJON MEG TÖBBET",
+    "scrollLeft": "Görgetés balra",
+    "scrollRight": "Görgetés jobbra",
+    "items": {
+      "garaze": "Acélgarázsok",
+      "wiatyRowerowe": "Kerékpártárolók",
+      "wygrodzenia": "Ipari Kerítések",
+      "wiatyOgrodowe": "Kerti Előtetők",
+      "altany": "Hulladéktárolók",
+      "bramySegmentowe": "Szekcionált Kapuk"
+    }
+  },
+  "cta": {
+    "title": "Készen áll a",
+    "titleHighlight": "változásra?",
+    "description": "Tervezze meg saját acélszerkezetét 3D konfigurátorunkban, vagy kérjen ingyenes szakértői ajánlatot.",
+    "configBtn": "Tervezés 3D-ben",
+    "contactBtn": "Kapcsolatfelvétel"
+  }
+}

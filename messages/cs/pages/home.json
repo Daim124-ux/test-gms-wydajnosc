@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LÍDR VÝROBY V POLSKU",
+    "titlePrefix": "Výrobce garáží, garážových vrat, altánů a přístřešků",
+    "titleBrand": "GMS System",
+    "description": "GMS System je společnost tvořená s vášní a nasazením, s dlouholetými zkušenostmi na trhu. Jako výrobce plechových garáží, vrat a přístřešků nabízíme funkční a estetická řešení.",
+    "configureBtn": "NAKONFIGURUJTE SI",
+    "realizationsBtn": "ZOBRAZIT REALIZACE",
+    "categories": {
+      "garaze": "ocelové garáže",
+      "bramyGarazowe": "garážová vrata",
+      "altany": "přístřešky na odpad",
+      "wiaty": "ocelové přístřešky",
+      "wygrodzenia": "průmyslová oplocení",
+      "oslony": "kryty popelnic",
+      "scianki": "dělicí stěny",
+      "zielonyDach": "altány se zelenou střechou",
+      "drzwiPiwniczne": "sklepní dveře",
+      "bramySegmentowe": "sekční vrata",
+      "garazeSuperstrong": "garáže superstrong"
+    },
+    "callouts": {
+      "garaze": "OCELOVÉ GARÁŽE",
+      "bramyGarazowe": "GARÁŽOVÁ VRATA",
+      "altany": "PŘÍSTREŠKY NA ODPAD",
+      "wiaty": "OCELOVÉ PŘÍSTREŠKY",
+      "wygrodzenia": "PRŮMYSLOVÁ OPLOCENÍ",
+      "oslony": "KRYTY POPELNIC",
+      "scianki": "DĚLICÍ STĚNY",
+      "zielonyDach": "GARÁŽ SE ZELENOU STŘECHOU",
+      "drzwiPiwniczne": "SKLEPNÍ DVEŘE",
+      "bramySegmentowe": "SEKČNÍ VRATA",
+      "garazeSuperstrong": "GARÁŽE SUPERSTRONG"
+    }
+  },
+  "about": {
+    "badge": "Prémiová kvalita",
+    "title": "Tvořeno s vášní.",
+    "titleHighlight": "Osvědčeno v praxi.",
+    "description": "Jako výrobce ocelových garáží, vrat a oplocení nabízíme funkční řešení nejvyšší kvality.",
+    "facts": [
+      "Více než 30 let zkušeností",
+      "Tisíce dokončených projektů",
+      "Dodávky po celé Evropě",
+      "Řešení pro rodinné domy i sídliště"
+    ]
+  },
+  "categories": {
+    "badge": "Kategorie Produktů",
+    "title": "Naše výroba.",
+    "subtitle": "Vyberte si vhodné řešení.",
+    "prevCategory": "Předchozí kategorie",
+    "nextCategory": "Další kategorie",
+    "items": {
+      "garaze": {
+        "title": "Ocelové Garáže",
+        "description": "Odolné a moderní garáže pro jakýkoliv pozemek. Možnost individuálního přizpůsobení na míru."
+      },
+      "bramy": {
+        "title": "Garážová Vrata",
+        "description": "Bezpečná výklopná i dvoukřídlá vrata, přesně přizpůsobená vaší garáži."
+      },
+      "altany": {
+        "title": "Přístřešky na Odpad",
+        "description": "Estetické a funkční přístřešky pro čisté a diskrétní uložení kontejnerů."
+      },
+      "wiaty": {
+        "title": "Ocelové Přístřešky",
+        "description": "Pevná zastřešení spolehlivě chránící před nepříznivými vlivy počasí."
+      },
+      "wygrodzenia": {
+        "title": "Průmyslová Oplocení",
+        "description": "Robustní oplocení a přepážky ideální pro sklady a průmyslové objekty."
+      },
+      "oslony": {
+        "title": "Kryty Popelnic",
+        "description": "Moderní boxy usnadňující třídění odpadu a chránící čistý vzhled okolí."
+      },
+      "scianki": {
+        "title": "Dělicí Stěny",
+        "description": "Praktická řešení pro rozdělení sklepních kójí a skladových prostor."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Distribuční síť",
+    "title": "Kde koupit?",
+    "subtitle": "Kontaktujte našeho distributora.",
+    "modalTitle": "Distributor",
+    "modalSubtitle": "Spojte se se zástupcem pro váš region",
+    "selectedCountry": "Vybraná země",
+    "nameLabel": "Jméno (volitelné)",
+    "namePlaceholder": "Vaše jméno",
+    "emailLabel": "E-mail (vyžadováno)",
+    "emailPlaceholder": "Váš e-mail",
+    "interestLabel": "O jaké produkty máte zájem?",
+    "submitBtn": "Odeslat poptávku",
+    "submitting": "Odesílání...",
+    "note": "Zanechte nám kontakt a my jej předáme partnerovi, který se vám brzy ozve.",
+    "toastDeselect": "Zrušte zaškrtnutí \"Obecné informace\", abyste mohli vybrat kategorie.",
+    "successTitle": "Úspěšně odesláno!",
+    "successGreeting": "Děkujeme",
+    "successNotice": "Předali jsme vaši poptávku distributorovi v zemi:",
+    "closeBtn": "Zavřít",
+    "interests": {
+      "general": "Obecné informace o produktech",
+      "garaze": "Ocelové Garáže",
+      "bramy": "Garážová Vrata",
+      "altany": "Přístřešky na Odpad",
+      "wiaty": "Ocelové Přístřešky",
+      "wygrodzenia": "Průmyslová Oplocení",
+      "oslony": "Kryty Popelnic",
+      "scianki": "Dělicí Stěny"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D Konfigurátor",
+    "title": "Váš projekt.",
+    "subtitle": "V každém rozměru.",
+    "description": "Postavte si ideální prostor. Měňte rozměry, barvy a výbavu v reálném čase pomocí našeho 3D nástroje.",
+    "button": "Spustit konfigurátor"
+  },
+  "storePromo": {
+    "badge": "Online Obchod",
+    "title": "Pohodlný nákup.",
+    "subtitle": "Přímo od výrobce.",
+    "description": "Objednávejte přístřešky, pohony vrat a montážní doplňky přímo od výrobce bez prostředníků a se zárukou kvality.",
+    "boxTitle": "Kompletní řešení na jednom místě",
+    "benefits": [
+      "Ceny přímo od výrobce",
+      "Široká nabídka příslušenství",
+      "Rychlé zpracování objednávek",
+      "Bezpečné online platby"
+    ],
+    "button": "Přejít do obchodu"
+  },
+  "b2b": {
+    "badge": "B2B Partneři",
+    "title": "Byznys zóna.",
+    "subtitle": "Materiály pro profesionály.",
+    "description": "Spolupracujeme s developery, architekty i prodejci. Nabízíme kompletní technickou dokumentaci a poradenství.",
+    "distributor": {
+      "title": "Staňte se distributorem",
+      "description": "Připojte se k naší síti a prodávejte výrobky GMS System s plnou marketingovou podporou.",
+      "linkText": "Zjistit více"
+    },
+    "architect": {
+      "title": "Zóna pro architekty",
+      "description": "Výkresy DWG, 3D modely, technické listy a certifikace potřebné k projektování.",
+      "linkText": "Stáhnout podklady"
+    },
+    "catalogs": {
+      "title": "Katalogy a ceníky",
+      "description": "Aktuální katalogy a velkoobchodní ceníky pro naše obchodní partnery.",
+      "linkText": "Zobrazit katalogy"
+    },
+    "certificate": "Certifikovaná kvalita produktů"
+  },
+  "blog": {
+    "badge": "Znalostní báze",
+    "title": "Nejnovější články.",
+    "subtitle": "Inspirace a odborné rady.",
+    "buttonAll": "Všechny články",
+    "readArticle": "Číst článek",
+    "posts": [
+      {
+        "title": "Jak správně připravit podklad pro plechovou garáž?",
+        "excerpt": "Kvalitní betonová deska je klíčem k dlouhé životnosti celé stavby. Přečtěte si náš návod.",
+        "date": "10. zář. 2026",
+        "category": "Návod"
+      },
+      {
+        "title": "Moderní přístřešky na odpad na sídlištích – trendy 2026",
+        "excerpt": "Estetika a funkčnost se prolínají. Představujeme nejnovější realizované projekty.",
+        "date": "28. srp. 2026",
+        "category": "Realizace"
+      },
+      {
+        "title": "Výběr pohonu pro výklopná vrata: Na co se zaměřit?",
+        "excerpt": "Automatizace zvyšuje komfort. Jak vybrat správný motor podle rozměrů a hmotnosti vrat.",
+        "date": "15. srp. 2026",
+        "category": "Znalosti"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Naše Realizace.",
+    "subtitle": "Inspirujte se projekty našich zákazníků po celé Evropě.",
+    "viewAll": "Zobrazit celou galerii",
+    "learnMore": "ZJISTIT VÍCE",
+    "scrollLeft": "Posunout doleva",
+    "scrollRight": "Posunout doprava",
+    "items": {
+      "garaze": "Ocelové Garáže",
+      "wiatyRowerowe": "Cyklistické Přístřešky",
+      "wygrodzenia": "Průmyslová Oplocení",
+      "wiatyOgrodowe": "Zahradní Přístřešky",
+      "altany": "Přístřešky na Odpad",
+      "bramySegmentowe": "Sekční Vrata"
+    }
+  },
+  "cta": {
+    "title": "Připraveni na",
+    "titleHighlight": "změnu?",
+    "description": "Navrhněte si ideální prostor pomocí našeho 3D konfigurátoru nebo kontaktujte naše poradce pro bezplatnou kalkulaci.",
+    "configBtn": "Konfigurovat v 3D",
+    "contactBtn": "Kontaktujte nás"
+  }
+}

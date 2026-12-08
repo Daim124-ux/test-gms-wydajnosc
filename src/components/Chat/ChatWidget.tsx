@@ -1,14 +1,18 @@
 'use client';
 
 import React, { useState, useRef, useEffect, useMemo, useCallback } from 'react';
-import { useChat } from 'ai/react';
-import { Minus, X, Send, Sparkles, User, Loader2, Info, Terminal, ChevronRight, ExternalLink, Trash2, Globe, Settings, Maximize2, Minimize2 } from 'lucide-react';
+import { X, Send, ChevronRight, Trash2, Globe, Settings, Maximize2, Minimize2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { type Message } from 'ai';
 import { getCurrentPageContext, type PageContext } from '@/lib/page-context';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
+
+interface ChatMessage {
+  id: string;
+  role: 'user' | 'assistant' | 'system';
+  content: string;
+}
 
 const QUICK_CHIPS = (t: any) => [
   { id: 'summary', label: t('chips.summary'), prompt: t('chips.summaryPrompt') },
@@ -28,26 +32,101 @@ const AIIcon = ({ className = "w-6 h-6" }: { className?: string }) => (
   </svg>
 );
 
-import { useLocale } from 'next-intl';
-
 export default function ChatWidget() {
   const t = useTranslations('global.chat');
   const locale = useLocale();
+  const [pathname, setPathname] = useState<string>('');
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      setPathname(window.location.pathname);
+    }
+  }, []);
+
   const [isOpen, setIsOpen] = useState(false);
   const [isMinimized, setIsMinimized] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [pageContext, setPageContext] = useState<PageContext | null>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
 
+  const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [input, setInput] = useState('');
+  const [isLoading, setIsLoading] = useState(false);
+
   const contextBody = useMemo(() => ({
     currentPageContent: pageContext ? JSON.stringify(pageContext) : '',
     locale: locale
   }), [pageContext, locale]);
 
-  const { messages, input, handleInputChange, handleSubmit, isLoading, append, setMessages } = useChat({
-    api: '/api/chat',
-    body: contextBody,
-  });
+  const sendMessage = useCallback(async (userMessage: ChatMessage) => {
+    if (isLoading) return;
+    setIsLoading(true);
+
+    const nextMessages = [...messages, userMessage];
+    setMessages(nextMessages);
+
+    const assistantId = `${Date.now()}-assistant`;
+
+    try {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          messages: nextMessages,
+          ...contextBody,
+        }),
+      });
+
+      if (!res.ok || !res.body) {
+        const errData = await res.json().catch(() => null);
+        throw new Error(errData?.error || 'Błąd komunikacji z asystentem AI.');
+      }
+
+      setMessages((prev) => [...prev, { id: assistantId, role: 'assistant', content: '' }]);
+
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let accumulated = '';
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        accumulated += decoder.decode(value, { stream: true });
+        const snapshot = accumulated;
+        setMessages((prev) =>
+          prev.map((m) => (m.id === assistantId ? { ...m, content: snapshot } : m))
+        );
+      }
+    } catch (err: any) {
+      console.error('Chat error:', err);
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: assistantId,
+          role: 'assistant',
+          content: err?.message || 'Wystąpił błąd podczas komunikacji z asystentem.',
+        },
+      ]);
+    } finally {
+      setIsLoading(false);
+    }
+  }, [isLoading, messages, contextBody]);
+
+  const handleInputChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
+    setInput(e.target.value);
+  }, []);
+
+  const handleSubmit = useCallback((e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const trimmed = input.trim();
+    if (!trimmed || isLoading) return;
+    setInput('');
+    sendMessage({
+      id: Date.now().toString(),
+      role: 'user',
+      content: trimmed,
+    });
+  }, [input, isLoading, sendMessage]);
 
   // 1. PERSISTENCE: Save to localStorage
   useEffect(() => {
@@ -69,7 +148,7 @@ export default function ChatWidget() {
         console.error('Failed to parse chat history', e);
       }
     }
-  }, [setMessages]);
+  }, []);
 
   // 3. PAGE CONTEXT & 3D UPDATES
   useEffect(() => {
@@ -86,7 +165,7 @@ export default function ChatWidget() {
   }, [isOpen]);
 
   const handleChipClick = (prompt: string) => {
-    append({
+    sendMessage({
       id: Date.now().toString(),
       role: 'user',
       content: prompt,
@@ -98,13 +177,15 @@ export default function ChatWidget() {
       localStorage.removeItem(STORAGE_KEY);
       setMessages([]);
     }
-  }, [setMessages, t]);
+  }, [t]);
 
   useEffect(() => {
     if (scrollRef.current) {
       scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
     }
   }, [messages, isMinimized]);
+
+  if (pathname && pathname.includes('/admin')) return null;
 
   return (
     <div className="fixed inset-0 z-[9999] font-sans pointer-events-none p-5 md:p-6 flex flex-col justify-end items-end">
@@ -186,7 +267,7 @@ export default function ChatWidget() {
                   </div>
                 )}
 
-                {messages.map((m: Message) => (
+                {messages.map((m: ChatMessage) => (
                   <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}

@@ -3,16 +3,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 import { ShoppingBag, ArrowRight, CheckCircle2 } from 'lucide-react';
 
-const benefits = [
-  'Ceny prosto od producenta',
-  'Szeroki wybór akcesoriów',
-  'Szybka realizacja zamówień',
-  'Bezpieczne płatności online'
-];
-
 export default function HomeStorePromo() {
+  const t = useTranslations('pages.home.storePromo');
+  const benefits = [0, 1, 2, 3].map((i) => t(`benefits.${i}`));
+
   return (
     <section className="relative w-full py-32 bg-[#050505] overflow-hidden flex flex-col items-center justify-center text-center border-t border-white/5">
       {/* Background glow effects */}
@@ -27,7 +24,7 @@ export default function HomeStorePromo() {
           className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-widest text-[#ffcc33] uppercase mb-8"
         >
           <ShoppingBag className="w-3 h-3 mr-2" />
-          Sklep Online
+          {t('badge')}
         </motion.div>
 
         <motion.h2
@@ -37,7 +34,7 @@ export default function HomeStorePromo() {
           transition={{ delay: 0.1 }}
           className="text-5xl md:text-7xl font-semibold tracking-tighter text-white mb-6 max-w-4xl"
         >
-          Wygodne zakupy. <span className="text-gray-500">Bezpośrednio od nas.</span>
+          {t('title')} <span className="text-gray-500">{t('subtitle')}</span>
         </motion.h2>
 
         <motion.p
@@ -47,7 +44,7 @@ export default function HomeStorePromo() {
           transition={{ delay: 0.2 }}
           className="text-xl text-gray-400 max-w-2xl font-light mb-16 text-pretty"
         >
-          Zamawiaj gotowe wiaty, akcesoria do bram, napędy i elementy wykończeniowe prosto od producenta, bez pośredników i z gwarancją jakości.
+          {t('description')}
         </motion.p>
 
         <motion.div
@@ -58,7 +55,7 @@ export default function HomeStorePromo() {
           className="relative w-full max-w-[1000px] bg-white/5 border border-white/10 rounded-[2.5rem] p-8 md:p-16 overflow-hidden flex flex-col md:flex-row items-center justify-between shadow-2xl"
         >
           <div className="relative z-10 md:w-1/2 mb-12 md:mb-0 text-left">
-            <h3 className="text-3xl font-semibold text-white mb-8 tracking-tight">Gotowe rozwiązania w jednym miejscu</h3>
+            <h3 className="text-3xl font-semibold text-white mb-8 tracking-tight">{t('boxTitle')}</h3>
             <ul className="space-y-4 mb-10">
               {benefits.map((benefit, idx) => (
                 <li key={idx} className="flex items-center gap-3 text-gray-300 font-light text-lg">
@@ -73,7 +70,7 @@ export default function HomeStorePromo() {
               prefetch={false}
               className="inline-flex items-center justify-center px-8 py-4 bg-white hover:bg-gray-200 text-black font-semibold rounded-full transition-colors duration-300"
             >
-              Przejdź do sklepu
+              {t('button')}
               <ArrowRight className="w-5 h-5 ml-2" />
             </Link>
           </div>

@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LEADER DI PRODUZIONE IN POLONIA",
+    "titlePrefix": "Produttore di garage, portoni, gazebo e tettoie",
+    "titleBrand": "GMS System",
+    "description": "GMS System è un'azienda guidata dalla passione e dall'esperienza. Offriamo soluzioni funzionali ed estetiche in acciaio per case e condomini.",
+    "configureBtn": "CONFIGURA SU MISURA",
+    "realizationsBtn": "VEDI REALIZZAZIONI",
+    "categories": {
+      "garaze": "garage in acciaio",
+      "bramyGarazowe": "portoni da garage",
+      "altany": "isole ecologiche",
+      "wiaty": "tettoie in acciaio",
+      "wygrodzenia": "recinzioni industriali",
+      "oslony": "coperture per cassonetti",
+      "scianki": "pareti divisorie",
+      "zielonyDach": "gazebo con tetto verde",
+      "drzwiPiwniczne": "porte per cantine",
+      "bramySegmentowe": "portoni sezionali",
+      "garazeSuperstrong": "garage superstrong"
+    },
+    "callouts": {
+      "garaze": "GARAGE IN ACCIAIO",
+      "bramyGarazowe": "PORTONI DA GARAGE",
+      "altany": "ISOLE ECOLOGICHE",
+      "wiaty": "TETTOIE IN ACCIAIO",
+      "wygrodzenia": "RECINZIONI INDUSTRIALI",
+      "oslony": "COPERTURE CASSONETTI",
+      "scianki": "PARETI DIVISORIE",
+      "zielonyDach": "GARAGE CON TETTO VERDE",
+      "drzwiPiwniczne": "PORTE PER CANTINE",
+      "bramySegmentowe": "PORTONI SEZIONALI",
+      "garazeSuperstrong": "GARAGE SUPERSTRONG"
+    }
+  },
+  "about": {
+    "badge": "Qualità di classe premium",
+    "title": "Creato con passione.",
+    "titleHighlight": "Testato sul campo.",
+    "description": "Come produttore di garage e portoni in acciaio, garantiamo massima sicurezza e funzionalità.",
+    "facts": [
+      "Oltre 30 anni di esperienza",
+      "Migliaia di progetti completati",
+      "Consegne in tutta Europa",
+      "Soluzioni per residenze e condomini"
+    ]
+  },
+  "categories": {
+    "badge": "Categorie di Prodotti",
+    "title": "La nostra produzione.",
+    "subtitle": "Scegli la soluzione ideale.",
+    "prevCategory": "Categoria precedente",
+    "nextCategory": "Categoria successiva",
+    "items": {
+      "garaze": {
+        "title": "Garage in Acciaio",
+        "description": "Garage in lamiera moderni e resistenti per qualsiasi proprietà. Completamente personalizzabili."
+      },
+      "bramy": {
+        "title": "Portoni da Garage",
+        "description": "Portoni basculanti e a due battenti sicuri, realizzati su misura per il tuo box."
+      },
+      "altany": {
+        "title": "Isole Ecologiche",
+        "description": "Coperture estetiche e funzionali per nascondere con discrezione i cassonetti dei rifiuti."
+      },
+      "wiaty": {
+        "title": "Tettoie in Acciaio",
+        "description": "Robuste pensiline e tettoie per proteggere veicoli e attrezzature dalle intemperie."
+      },
+      "wygrodzenia": {
+        "title": "Recinzioni Industriali",
+        "description": "Sistemi di delimitazione modulari perfetti per magazzini e stabilimenti produttivi."
+      },
+      "oslony": {
+        "title": "Coperture Cassonetti",
+        "description": "Box di copertura moderni per migliorare il decoro urbano e l'igiene."
+      },
+      "scianki": {
+        "title": "Pareti Divisorie",
+        "description": "Pareti modulari pratiche per suddividere box, cantine e magazzini."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Rete di distribuzione",
+    "title": "Dove acquistare?",
+    "subtitle": "Contatta il nostro distributore di zona.",
+    "modalTitle": "Distributore",
+    "modalSubtitle": "Contatta il referente per la tua regione",
+    "selectedCountry": "Paese selezionato",
+    "nameLabel": "Nome (opzionale)",
+    "namePlaceholder": "Il tuo nome",
+    "emailLabel": "E-mail (obbligatorio)",
+    "emailPlaceholder": "Il tuo indirizzo e-mail",
+    "interestLabel": "Cosa ti interessa?",
+    "submitBtn": "Invia richiesta",
+    "submitting": "Invio in corso...",
+    "note": "Lascia i tuoi recapiti: li inoltreremo al partner commerciale che ti ricontatterà al più presto.",
+    "toastDeselect": "Deseleziona \"Informazioni generali\" per scegliere categorie specifiche.",
+    "successTitle": "Inviato con successo!",
+    "successGreeting": "Grazie",
+    "successNotice": "Abbiamo inoltrato la tua richiesta al distributore in:",
+    "closeBtn": "Chiudi",
+    "interests": {
+      "general": "Informazioni generali sui prodotti",
+      "garaze": "Garage in Acciaio",
+      "bramy": "Portoni da Garage",
+      "altany": "Isole Ecologiche",
+      "wiaty": "Tettoie in Acciaio",
+      "wygrodzenia": "Recinzioni Industriali",
+      "oslony": "Coperture Cassonetti",
+      "scianki": "Pareti Divisorie"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "Configuratore 3D",
+    "title": "Il tuo progetto.",
+    "subtitle": "In ogni dimensione.",
+    "description": "Disegna il tuo spazio ideale. Modifica dimensioni, colori e accessori in tempo reale con lo strumento 3D.",
+    "button": "Apri il configuratore"
+  },
+  "storePromo": {
+    "badge": "Negozio Online",
+    "title": "Acquisti comodi.",
+    "subtitle": "Direttamente dal produttore.",
+    "description": "Ordina pensiline, automazioni per cancelli e finiture direttamente dalla fabbrica, con garanzia totale.",
+    "boxTitle": "Soluzioni pronte in un unico posto",
+    "benefits": [
+      "Prezzi diretti di fabbrica",
+      "Vasta gamma di accessori",
+      "Elaborazione rapida degli ordini",
+      "Pagamenti online protetti e sicuri"
+    ],
+    "button": "Vai allo shop"
+  },
+  "b2b": {
+    "badge": "Partner B2B",
+    "title": "Area Business.",
+    "subtitle": "Materiali per professionisti.",
+    "description": "Collaboriamo con imprese edili, architetti e rivenditori. Forniamo documentazione tecnica completa e supporto.",
+    "distributor": {
+      "title": "Diventa distributore",
+      "description": "Entra nella nostra rete europea e distribuisci i prodotti GMS System con il nostro supporto marketing.",
+      "linkText": "Scopri di più"
+    },
+    "architect": {
+      "title": "Spazio Architetti",
+      "description": "File DWG, modelli 3D, certificati e specifiche tecniche per la progettazione.",
+      "linkText": "Scarica materiali"
+    },
+    "catalogs": {
+      "title": "Cataloghi e listini",
+      "description": "Cataloghi aggiornati e listini prezzi all'ingrosso dedicati ai partner commerciali.",
+      "linkText": "Sfoglia cataloghi"
+    },
+    "certificate": "Qualità certificata dei prodotti"
+  },
+  "blog": {
+    "badge": "Centro risorse",
+    "title": "Ultimi articoli.",
+    "subtitle": "Ispirazioni e competenze tecniche.",
+    "buttonAll": "Tutti gli articoli",
+    "readArticle": "Leggi articolo",
+    "posts": [
+      {
+        "title": "Come preparare correttamente la base per un garage in metallo?",
+        "excerpt": "Una platea di cemento ben eseguita è fondamentale per la tenuta nel tempo. Leggi la nostra guida.",
+        "date": "10 set 2026",
+        "category": "Guida"
+      },
+      {
+        "title": "Isole ecologiche moderne per condomini – trend 2026",
+        "excerpt": "Eleganza e pulizia per gli spazi comuni. Scopri le nostre ultime installazioni in Europa.",
+        "date": "28 ago 2026",
+        "category": "Progetti"
+      },
+      {
+        "title": "Scegliere il motore per portone basculante: cosa considerare?",
+        "excerpt": "L'automazione semplifica la vita quotidiana. Come calcolare la potenza in base al peso del portone.",
+        "date": "15 ago 2026",
+        "category": "Tecnica"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Le Nostre Realizzazioni.",
+    "subtitle": "Lasciati ispirare dalle strutture installate per i nostri clienti in tutta Europa.",
+    "viewAll": "Vedi tutta la galleria",
+    "learnMore": "SCOPRI DI PIÙ",
+    "scrollLeft": "Scorri a sinistra",
+    "scrollRight": "Scorri a destra",
+    "items": {
+      "garaze": "Garage in Acciaio",
+      "wiatyRowerowe": "Tettoie per Biciclette",
+      "wygrodzenia": "Recinzioni Industriali",
+      "wiatyOgrodowe": "Tettoie da Giardino",
+      "altany": "Isole Ecologiche",
+      "bramySegmentowe": "Portoni Sezionali"
+    }
+  },
+  "cta": {
+    "title": "Pronto per il",
+    "titleHighlight": "cambiamento?",
+    "description": "Configura la tua struttura su misura in 3D oppure contatta i nostri consulenti per un preventivo gratuito.",
+    "configBtn": "Configura in 3D",
+    "contactBtn": "Contattaci"
+  }
+}

@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useRef, useState } from 'react';
 import { Link, usePathname, useRouter } from '@/i18n/navigation';
+import { useLanguageTransition } from '@/components/common/LiquidGlassLanguageTransition';
 import MegaMenu from './MegaMenu';
 import SearchPanel from './SearchPanel';
 import './Header.css';
@@ -12,19 +13,19 @@ import './Header.css';
 type HeaderPanel = 'products' | 'more' | null;
 
 const languages = [
-  { code: 'pl', country: 'Polska', language: 'Polski', flag: 'PL' },
-  { code: 'en', country: 'UK', language: 'English', flag: 'GB' },
-  { code: 'de', country: 'Deutschland', language: 'Deutsch', flag: 'DE' },
-  { code: 'fr', country: 'France', language: 'Français', flag: 'FR' },
-  { code: 'ua', country: 'Україна', language: 'Українська', flag: 'UA' },
-  { code: 'sk', country: 'Slovensko', language: 'Slovenčina', flag: 'SK' },
-  { code: 'cs', country: 'Česko', language: 'Čeština', flag: 'CZ' },
-  { code: 'hu', country: 'Magyarország', language: 'Magyar', flag: 'HU' },
-  { code: 'da', country: 'Danmark', language: 'Dansk', flag: 'DK' },
-  { code: 'it', country: 'Italia', language: 'Italiano', flag: 'IT' },
-  { code: 'nl', country: 'Nederland', language: 'Nederlands', flag: 'NL' },
-  { code: 'no', country: 'Norge', language: 'Norsk', flag: 'NO' },
-  { code: 'sv', country: 'Sverige', language: 'Svenska', flag: 'SE' },
+  { code: 'pl', country: 'Polska', language: 'Polski', flag: '🇵🇱' },
+  { code: 'en', country: 'UK', language: 'English', flag: '🇬🇧' },
+  { code: 'de', country: 'Deutschland', language: 'Deutsch', flag: '🇩🇪' },
+  { code: 'fr', country: 'France', language: 'Français', flag: '🇫🇷' },
+  { code: 'ua', country: 'Україна', language: 'Українська', flag: '🇺🇦' },
+  { code: 'sk', country: 'Slovensko', language: 'Slovenčina', flag: '🇸🇰' },
+  { code: 'cs', country: 'Česko', language: 'Čeština', flag: '🇨🇿' },
+  { code: 'hu', country: 'Magyarország', language: 'Magyar', flag: '🇭🇺' },
+  { code: 'da', country: 'Danmark', language: 'Dansk', flag: '🇩🇰' },
+  { code: 'it', country: 'Italia', language: 'Italiano', flag: '🇮🇹' },
+  { code: 'nl', country: 'Nederland', language: 'Nederlands', flag: '🇳🇱' },
+  { code: 'no', country: 'Norge', language: 'Norsk', flag: '🇳🇴' },
+  { code: 'sv', country: 'Sverige', language: 'Svenska', flag: '🇸🇪' },
 ] as const;
 
 const productButtonLabels: Record<string, string> = {
@@ -38,6 +39,7 @@ export default function Header() {
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
+  const { triggerLanguageTransition } = useLanguageTransition();
   const languageRef = useRef<HTMLDivElement>(null);
   const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [activePanel, setActivePanel] = useState<HeaderPanel>(null);
@@ -105,7 +107,7 @@ export default function Header() {
 
   const changeLanguage = (languageCode: string) => {
     setIsLanguageOpen(false);
-    router.replace(pathname, { locale: languageCode });
+    triggerLanguageTransition(languageCode);
   };
 
   const togglePanel = (panel: Exclude<HeaderPanel, null>) => {

@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LEADING PRODUCER IN POLAND",
+    "titlePrefix": "Manufacturer of garages, garage doors, gazebos and carports",
+    "titleBrand": "GMS System",
+    "description": "GMS System is built on passion and commitment, with many years of market experience. As a manufacturer of steel garages, sectional doors, industrial enclosures, and bin shelters, we deliver functional and aesthetic solutions that enhance security and organize space for residential estates and private properties. Discover what you gain by choosing premium quality and dedicated expertise!",
+    "configureBtn": "CUSTOMIZE YOUR PRODUCT",
+    "realizationsBtn": "VIEW REALIZATIONS",
+    "categories": {
+      "garaze": "steel garages",
+      "bramyGarazowe": "garage doors",
+      "altany": "bin shelters",
+      "wiaty": "steel carports",
+      "wygrodzenia": "industrial enclosures",
+      "oslony": "bin covers",
+      "scianki": "partition walls",
+      "zielonyDach": "green roof shelters",
+      "drzwiPiwniczne": "basement doors",
+      "bramySegmentowe": "sectional doors",
+      "garazeSuperstrong": "superstrong garages"
+    },
+    "callouts": {
+      "garaze": "STEEL GARAGES",
+      "bramyGarazowe": "GARAGE DOORS",
+      "altany": "BIN SHELTERS",
+      "wiaty": "STEEL CARPORTS",
+      "wygrodzenia": "INDUSTRIAL ENCLOSURES",
+      "oslony": "BIN COVERS",
+      "scianki": "PARTITION WALLS",
+      "zielonyDach": "GREEN ROOF GARAGE",
+      "drzwiPiwniczne": "BASEMENT DOORS",
+      "bramySegmentowe": "SECTIONAL DOORS",
+      "garazeSuperstrong": "SUPERSTRONG GARAGES"
+    }
+  },
+  "about": {
+    "badge": "Premium class quality",
+    "title": "Created with passion.",
+    "titleHighlight": "Battle-tested.",
+    "description": "As a manufacturer of steel garages, garage doors, enclosures and bin shelters, we offer functional solutions that increase security and facilitate space management. Discover our quality.",
+    "facts": [
+      "Over 30 years of experience",
+      "Thousands of completed projects",
+      "Deliveries across all Europe",
+      "Solutions for homes and estates"
+    ]
+  },
+  "categories": {
+    "badge": "Product Categories",
+    "title": "Our production.",
+    "subtitle": "Choose the right solution.",
+    "prevCategory": "Previous category",
+    "nextCategory": "Next category",
+    "items": {
+      "garaze": {
+        "title": "Steel Garages",
+        "description": "Durable and modern garages for any property. Fully customizable to custom dimensions."
+      },
+      "bramy": {
+        "title": "Garage Doors",
+        "description": "Secure up-and-over and double-leaf doors tailored precisely to your garage."
+      },
+      "altany": {
+        "title": "Bin Shelters",
+        "description": "Aesthetic and functional shelters discreetly organizing waste disposal zones."
+      },
+      "wiaty": {
+        "title": "Steel Carports",
+        "description": "Sturdy steel shelters protecting vehicles and equipment against weather conditions."
+      },
+      "wygrodzenia": {
+        "title": "Industrial Enclosures",
+        "description": "Reliable partition systems perfect for logistics hubs and industrial premises."
+      },
+      "oslony": {
+        "title": "Bin Covers",
+        "description": "Modern enclosures simplifying waste management and elevating property appearance."
+      },
+      "scianki": {
+        "title": "Partition Walls",
+        "description": "Modular, high-durability dividing walls for storage rooms and basement compartments."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Distribution Network",
+    "title": "Where to buy?",
+    "subtitle": "Contact our regional distributor.",
+    "modalTitle": "Distributor",
+    "modalSubtitle": "Contact your local representative",
+    "selectedCountry": "Selected country",
+    "nameLabel": "Name (optional)",
+    "namePlaceholder": "Your name",
+    "emailLabel": "E-mail (required)",
+    "emailPlaceholder": "Your email address",
+    "interestLabel": "What are you interested in?",
+    "submitBtn": "Send contact request",
+    "submitting": "Sending...",
+    "note": "Leave your contact details and we will forward them to the partner responsible for your region.",
+    "toastDeselect": "Deselect \"General product info\" to pick individual categories.",
+    "successTitle": "Sent successfully!",
+    "successGreeting": "Thank you",
+    "successNotice": "We have forwarded your inquiry to the distributor in:",
+    "closeBtn": "Close",
+    "interests": {
+      "general": "General product info",
+      "garaze": "Steel Garages",
+      "bramy": "Garage Doors",
+      "altany": "Bin Shelters",
+      "wiaty": "Steel Carports",
+      "wygrodzenia": "Industrial Enclosures",
+      "oslony": "Bin Covers",
+      "scianki": "Partition Walls"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D Configurator",
+    "title": "Your project.",
+    "subtitle": "In every dimension.",
+    "description": "Design the perfect space. Modify dimensions, colors, and options in real time with our interactive 3D tool.",
+    "button": "Launch Configurator"
+  },
+  "storePromo": {
+    "badge": "Online Store",
+    "title": "Convenient shopping.",
+    "subtitle": "Directly from the manufacturer.",
+    "description": "Order ready-made carports, door accessories, motors, and finishing trims straight from the source with full warranty.",
+    "boxTitle": "Complete solutions in one place",
+    "benefits": [
+      "Direct manufacturer pricing",
+      "Comprehensive accessory range",
+      "Fast fulfillment and dispatch",
+      "Secure online transactions"
+    ],
+    "button": "Go to Store"
+  },
+  "b2b": {
+    "badge": "B2B Partners",
+    "title": "Business Zone.",
+    "subtitle": "Resources for professionals.",
+    "description": "We cooperate with property developers, architects, and trade partners, supplying full CAD/BIM docs and expert advisory.",
+    "distributor": {
+      "title": "Become a Distributor",
+      "description": "Join our European network and distribute GMS System products with dedicated marketing backing.",
+      "linkText": "Learn more"
+    },
+    "architect": {
+      "title": "Architect Hub",
+      "description": "DWG blueprints, 3D models, technical approvals, and architectural documentation.",
+      "linkText": "Download files"
+    },
+    "catalogs": {
+      "title": "Catalogs & Pricing",
+      "description": "Up-to-date product catalogs and commercial price lists for verified business partners.",
+      "linkText": "View catalogs"
+    },
+    "certificate": "Certified product quality"
+  },
+  "blog": {
+    "badge": "Knowledge Hub",
+    "title": "Latest Posts.",
+    "subtitle": "Insights & inspiration.",
+    "buttonAll": "All articles",
+    "readArticle": "Read article",
+    "posts": [
+      {
+        "title": "How to properly prepare the foundation for a steel garage?",
+        "excerpt": "Correct concrete base preparation is vital for structural stability and longevity. Read our guide.",
+        "date": "Sep 10, 2026",
+        "category": "Guide"
+      },
+      {
+        "title": "Modern bin shelters for residential estates – 2026 trends",
+        "excerpt": "Aesthetics and usability in harmony. Explore our latest European estate installations.",
+        "date": "Aug 28, 2026",
+        "category": "Projects"
+      },
+      {
+        "title": "Choosing an automated drive for up-and-over garage doors",
+        "excerpt": "Automation ensures everyday comfort. How to match motor power to door weight and leaf dimensions.",
+        "date": "Aug 15, 2026",
+        "category": "Knowledge"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Our Realizations.",
+    "subtitle": "Get inspired by projects completed for our clients across Europe.",
+    "viewAll": "Explore full gallery",
+    "learnMore": "LEARN MORE",
+    "scrollLeft": "Scroll left",
+    "scrollRight": "Scroll right",
+    "items": {
+      "garaze": "Steel Garages",
+      "wiatyRowerowe": "Bike Shelters",
+      "wygrodzenia": "Industrial Fencing",
+      "wiatyOgrodowe": "Garden Shelters",
+      "altany": "Bin Enclosures",
+      "bramySegmentowe": "Sectional Doors"
+    }
+  },
+  "cta": {
+    "title": "Ready for",
+    "titleHighlight": "a change?",
+    "description": "Design your custom steel structure using our 3D configurator or get in touch with our specialists for a free calculation.",
+    "configBtn": "Customize in 3D",
+    "contactBtn": "Contact us"
+  }
+}

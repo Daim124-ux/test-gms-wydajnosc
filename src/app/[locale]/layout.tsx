@@ -25,6 +25,8 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 
+import { LanguageTransitionProvider } from "@/components/common/LiquidGlassLanguageTransition";
+
 export default async function RootLayout({
   children,
   params
@@ -48,9 +50,13 @@ export default async function RootLayout({
       </head>
       <body className="min-h-full flex flex-col">
         <NextIntlClientProvider messages={messages} locale={locale}>
-          <Header />
-          {children}
-          <ChatWidget />
+          <LanguageTransitionProvider>
+            <div id="site-root" className="min-h-full flex flex-col flex-1">
+              <Header />
+              {children}
+            </div>
+            <ChatWidget />
+          </LanguageTransitionProvider>
         </NextIntlClientProvider>
         <SpeedInsights />
         <Analytics />

@@ -12,7 +12,7 @@ interface MapDot {
   left: string;
 }
 
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 // Mapa z ID z Illustratora (bez numerów zduplikowanych warstw) na kody ISO 3166-1 alpha-2
 const COUNTRY_CODE_MAP: Record<string, string> = {
@@ -115,6 +115,7 @@ export default function HomeWhereToBuy() {
   };
 
   const locale = useLocale();
+  const t = useTranslations('pages.home.whereToBuy');
   const countryNames = new Intl.DisplayNames([locale], { type: 'region' });
 
   useEffect(() => {
@@ -281,30 +282,30 @@ export default function HomeWhereToBuy() {
     }, 3000);
   };
 
-  const interestsList = [
-    'Ogólne informacje o produktach',
-    'Garaże Stalowe',
-    'Bramy Garażowe',
-    'Altany Śmietnikowe',
-    'Wiaty Stalowe',
-    'Wygrodzenia Przemysłowe',
-    'Osłony Śmietnikowe',
-    'Ścianki Działowe',
+  const interestItems = [
+    { id: 'general', key: 'general' },
+    { id: 'garaze', key: 'garaze' },
+    { id: 'bramy', key: 'bramy' },
+    { id: 'altany', key: 'altany' },
+    { id: 'wiaty', key: 'wiaty' },
+    { id: 'wygrodzenia', key: 'wygrodzenia' },
+    { id: 'oslony', key: 'oslony' },
+    { id: 'scianki', key: 'scianki' },
   ];
 
-  const handleInterestToggle = (interest: string) => {
-    if (interest === 'Ogólne informacje o produktach') {
-      if (selectedInterests.includes(interest)) {
+  const handleInterestToggle = (id: string) => {
+    if (id === 'general') {
+      if (selectedInterests.includes('general')) {
         setSelectedInterests([]);
       } else {
-        setSelectedInterests([interest]);
+        setSelectedInterests(['general']);
       }
     } else {
-      let newInterests = selectedInterests.filter((i) => i !== 'Ogólne informacje o produktach');
-      if (newInterests.includes(interest)) {
-        newInterests = newInterests.filter((i) => i !== interest);
+      let newInterests = selectedInterests.filter((i) => i !== 'general');
+      if (newInterests.includes(id)) {
+        newInterests = newInterests.filter((i) => i !== id);
       } else {
-        newInterests.push(interest);
+        newInterests.push(id);
       }
       setSelectedInterests(newInterests);
     }
@@ -327,7 +328,7 @@ export default function HomeWhereToBuy() {
           email,
           country: activeLocation.name,
           countryId: activeLocation.id,
-          interests: selectedInterests,
+          interests: selectedInterests.map(id => t(`interests.${id}`)),
         }),
       });
 
@@ -366,7 +367,7 @@ export default function HomeWhereToBuy() {
           viewport={{ once: true }}
           className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-widest text-[#ffcc33] uppercase mb-6"
         >
-          Sieć dystrybucji
+          {t('badge')}
         </motion.div>
         
         <motion.h2
@@ -376,8 +377,8 @@ export default function HomeWhereToBuy() {
           transition={{ delay: 0.1 }}
           className="text-4xl md:text-6xl font-semibold tracking-tighter text-white text-center max-w-3xl mb-16"
         >
-          Gdzie kupić? <br />
-          <span className="text-gray-500">Skontaktuj się z naszym dystrybutorem.</span>
+          {t('title')} <br />
+          <span className="text-gray-500">{t('subtitle')}</span>
         </motion.h2>
 
         {/* Kontener Mapy (Wspólny) */}
@@ -554,8 +555,8 @@ export default function HomeWhereToBuy() {
                     <MapPin className="w-6 h-6 text-[#ffcc33]" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-semibold text-white leading-tight">Dystrybutor</h3>
-                    <p className="text-gray-400 text-sm mt-0.5">Skontaktuj się z wybranym regionem</p>
+                    <h3 className="text-2xl font-semibold text-white leading-tight">{t('modalTitle')}</h3>
+                    <p className="text-gray-400 text-sm mt-0.5">{t('modalSubtitle')}</p>
                   </div>
                 </div>
 
@@ -564,7 +565,7 @@ export default function HomeWhereToBuy() {
                     
                     {/* Wybór Państwa */}
                     <div className="flex flex-col gap-1.5 relative">
-                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">Wybrane państwo</label>
+                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">{t('selectedCountry')}</label>
                       <button 
                         type="button"
                         onClick={() => setIsDropdownOpen(!isDropdownOpen)}
@@ -614,14 +615,14 @@ export default function HomeWhereToBuy() {
 
                     {/* Imię */}
                     <div className="flex flex-col gap-1.5 mt-2">
-                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">Imię (opcjonalnie)</label>
+                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">{t('nameLabel')}</label>
                       <div className="relative">
                         <User className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500" />
                         <input
                           type="text"
                           value={name}
                           onChange={(e) => setName(e.target.value)}
-                          placeholder="Twoje imię"
+                          placeholder={t('namePlaceholder')}
                           className="w-full bg-white/5 border border-white/10 rounded-xl py-3 pl-11 pr-4 text-white text-sm placeholder-gray-500 focus:outline-none focus:border-[#ffcc33]/50 focus:bg-white/10 transition-all"
                         />
                       </div>
@@ -629,7 +630,7 @@ export default function HomeWhereToBuy() {
 
                     {/* Email */}
                     <div className="flex flex-col gap-1.5">
-                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">E-mail (wymagany)</label>
+                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">{t('emailLabel')}</label>
                       <div className="relative">
                         <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500" />
                         <input
@@ -637,7 +638,7 @@ export default function HomeWhereToBuy() {
                           required
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
-                          placeholder="Twój adres e-mail"
+                          placeholder={t('emailPlaceholder')}
                           className="w-full bg-white/5 border border-white/10 rounded-xl py-3 pl-11 pr-4 text-white text-sm placeholder-gray-500 focus:outline-none focus:border-[#ffcc33]/50 focus:bg-white/10 transition-all"
                         />
                       </div>
@@ -645,25 +646,25 @@ export default function HomeWhereToBuy() {
 
                     {/* Checkboxy Zainteresowań */}
                     <div className="flex flex-col gap-2 mt-2">
-                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">Co Cię interesuje?</label>
+                      <label className="text-xs text-gray-400 font-medium uppercase tracking-wider pl-1">{t('interestLabel')}</label>
                       <div className="flex flex-wrap gap-2">
-                        {interestsList.map((interest) => {
-                          const isGeneralSelected = selectedInterests.includes('Ogólne informacje o produktach');
-                          const isOther = interest !== 'Ogólne informacje o produktach';
+                        {interestItems.map((item) => {
+                          const isGeneralSelected = selectedInterests.includes('general');
+                          const isOther = item.id !== 'general';
                           const isDisabled = isGeneralSelected && isOther;
-                          const isSelected = selectedInterests.includes(interest);
+                          const isSelected = selectedInterests.includes(item.id);
                           
                           const handleClick = () => {
                             if (isDisabled) {
-                              showToast('Odznacz "Ogólne informacje o produktach", aby wybrać poszczególne kategorie.');
+                              showToast(t('toastDeselect'));
                               return;
                             }
-                            handleInterestToggle(interest);
+                            handleInterestToggle(item.id);
                           };
 
                           return (
                             <button
-                              key={interest}
+                              key={item.id}
                               type="button"
                               onClick={handleClick}
                               className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
@@ -674,7 +675,7 @@ export default function HomeWhereToBuy() {
                                     : 'bg-white/5 border border-white/10 text-gray-300 hover:bg-white/10 hover:text-white'
                               }`}
                             >
-                              {interest}
+                              {t(`interests.${item.key}`)}
                             </button>
                           );
                         })}
@@ -686,11 +687,11 @@ export default function HomeWhereToBuy() {
                       disabled={isSubmitting}
                       className={`w-full font-bold py-3.5 rounded-xl transition-colors mt-4 text-sm tracking-wide shadow-[0_0_20px_rgba(255,204,51,0.2)] hover:shadow-[0_0_25px_rgba(255,204,51,0.4)] ${isSubmitting ? 'bg-[#ffcc33]/50 text-black/50 cursor-not-allowed' : 'bg-[#ffcc33] text-black hover:bg-white'}`}
                     >
-                      {isSubmitting ? 'Wysyłanie...' : 'Wyślij prośbę o kontakt'}
+                      {isSubmitting ? t('submitting') : t('submitBtn')}
                     </button>
                     
                     <p className="text-gray-500 text-xs text-center mt-2 px-4">
-                      Zostaw nam swój kontakt, a my przekażemy go partnerowi, który się do Ciebie odezwie.
+                      {t('note')}
                     </p>
 
                     <AnimatePresence>
@@ -715,15 +716,15 @@ export default function HomeWhereToBuy() {
                     <div className="w-16 h-16 rounded-full bg-green-500/10 flex items-center justify-center mb-4">
                       <CheckCircle2 className="w-8 h-8 text-green-500" />
                     </div>
-                    <h4 className="text-xl font-semibold text-white mb-2">Wysłano pomyślnie!</h4>
+                    <h4 className="text-xl font-semibold text-white mb-2">{t('successTitle')}</h4>
                     <p className="text-gray-400 text-base max-w-[250px]">
-                      Dziękujemy, {name ? <span className="text-white">{name}</span> : ''}{name ? ', p' : 'P'}rzekazaliśmy Twoje zgłoszenie do dystrybutora w: <strong className="text-[#ffcc33]">{activeLocation.name}</strong>.
+                      {t('successGreeting')}, {name ? <span className="text-white">{name}</span> : ''}{name ? ', ' : ' '}{t('successNotice')} <strong className="text-[#ffcc33]">{activeLocation.name}</strong>.
                     </p>
                     <button
                       onClick={closeForm}
                       className="mt-8 w-full bg-white/10 text-white font-semibold py-3 rounded-xl hover:bg-white/20 transition-colors text-sm"
                     >
-                      Zamknij
+                      {t('closeBtn')}
                     </button>
                   </motion.div>
                 )}

@@ -2523,13 +2523,15 @@
     "assets/videos/garaze-stalowe/Garaz_hero_video.mp4": {
       "variants": {
         "mobile": [
-          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video.mp4"
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_mobile.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_mobile.mp4"
         ],
         "desktop": [
-          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video.mp4"
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_desktop.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_desktop.mp4"
         ]
       },
-      "original": "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video.mp4"
+      "original": "https://d1moyf5ccth9x8.cloudfront.net/_optimized/originals/assets/videos/garaze-stalowe/Garaz_hero_video.mp4"
     },
     "assets/videos/garaze-stalowe/Garaz_hero_video_edit.mp4": {
       "variants": {
@@ -2643,6 +2645,58 @@
         ]
       },
       "original": "https://d1moyf5ccth9x8.cloudfront.net/_optimized/originals/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2.mp4"
+    },
+    "assets/videos/garaze-stalowe/cinematic_subtle_camera_motion1-ezgif.com-video-speed.mp4": {
+      "variants": {
+        "mobile": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion1-ezgif.com-video-speed_mobile.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion1-ezgif.com-video-speed_mobile.mp4"
+        ],
+        "desktop": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion1-ezgif.com-video-speed_desktop.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion1-ezgif.com-video-speed_desktop.mp4"
+        ]
+      },
+      "original": "https://d1moyf5ccth9x8.cloudfront.net/_optimized/originals/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion1-ezgif.com-video-speed.mp4"
+    },
+    "assets/videos/garaze-stalowe/cinematic_subtle_camera_motion_2 — kopia.mp4": {
+      "variants": {
+        "mobile": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2 — kopia_mobile.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2 — kopia_mobile.mp4"
+        ],
+        "desktop": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2 — kopia_desktop.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2 — kopia_desktop.mp4"
+        ]
+      },
+      "original": "https://d1moyf5ccth9x8.cloudfront.net/_optimized/originals/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2 — kopia.mp4"
+    },
+    "assets/videos/garaze-stalowe/cinematic_subtle_camera_motion_2.mp4": {
+      "variants": {
+        "mobile": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2_mobile.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2_mobile.mp4"
+        ],
+        "desktop": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2_desktop.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2_desktop.mp4"
+        ]
+      },
+      "original": "https://d1moyf5ccth9x8.cloudfront.net/_optimized/originals/assets/videos/garaze-stalowe/Cinematic_subtle_camera_motion_2.mp4"
+    },
+    "assets/videos/garaze-stalowe/garaz_hero_video.mp4": {
+      "variants": {
+        "mobile": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_mobile.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_mobile.mp4"
+        ],
+        "desktop": [
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_desktop.webm",
+          "https://d1moyf5ccth9x8.cloudfront.net/_optimized/assets/videos/garaze-stalowe/Garaz_hero_video_desktop.mp4"
+        ]
+      },
+      "original": "https://d1moyf5ccth9x8.cloudfront.net/_optimized/originals/assets/videos/garaze-stalowe/Garaz_hero_video.mp4"
     }
   }
 }

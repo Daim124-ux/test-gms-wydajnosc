@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "PRODUCTIELEIDER IN POLEN",
+    "titlePrefix": "Fabrikant van garages, garagedeuren, paviljoens en carports",
+    "titleBrand": "GMS System",
+    "description": "GMS System is met passie opgebouwd met jarenlange marktervaring. Als fabrikant van stalen garages, poorten en containerschuurtjes leveren we premium oplossingen.",
+    "configureBtn": "STEL ZELF SAMEN",
+    "realizationsBtn": "BEKIJK PROJECTEN",
+    "categories": {
+      "garaze": "stalen garages",
+      "bramyGarazowe": "garagedeuren",
+      "altany": "containerbergingen",
+      "wiaty": "stalen carports",
+      "wygrodzenia": "industriële omheiningen",
+      "oslony": "containerombouwen",
+      "scianki": "scheidingswanden",
+      "zielonyDach": "bergingen met groendak",
+      "drzwiPiwniczne": "kelderdeuren",
+      "bramySegmentowe": "sectionaaldeuren",
+      "garazeSuperstrong": "superstrong garages"
+    },
+    "callouts": {
+      "garaze": "STALEN GARAGES",
+      "bramyGarazowe": "GARAGEDEUREN",
+      "altany": "CONTAINERBERGINGEN",
+      "wiaty": "STALEN CARPORTS",
+      "wygrodzenia": "INDUSTRIËLE OMHEININGEN",
+      "oslony": "CONTAINEROMBOUWEN",
+      "scianki": "SCHEIDINGSWANDEN",
+      "zielonyDach": "GARAGE MET GROENDAK",
+      "drzwiPiwniczne": "KELDERDEUREN",
+      "bramySegmentowe": "SECTIONAALDEUREN",
+      "garazeSuperstrong": "SUPERSTRONG GARAGES"
+    }
+  },
+  "about": {
+    "badge": "Premium kwaliteit",
+    "title": "Gemaakt met passie.",
+    "titleHighlight": "Bewezen in de praktijk.",
+    "description": "Als fabrikant van stalen garages en poorten bieden we functionele en veilige oplossingen.",
+    "facts": [
+      "Meer dan 30 jaar ervaring",
+      "Duizenden gerealiseerde projecten",
+      "Levering door heel Europa",
+      "Oplossingen voor particulieren en bedrijven"
+    ]
+  },
+  "categories": {
+    "badge": "Productcategorieën",
+    "title": "Onze productie.",
+    "subtitle": "Kies de juiste oplossing.",
+    "prevCategory": "Vorige categorie",
+    "nextCategory": "Volgende categorie",
+    "items": {
+      "garaze": {
+        "title": "Stalen Garages",
+        "description": "Duurzame en moderne garages voor elk perceel. Volledig op maat samen te stellen."
+      },
+      "bramy": {
+        "title": "Garagedeuren",
+        "description": "Veilige kanteldeuren en openslaande poorten, perfect passend bij uw garage."
+      },
+      "altany": {
+        "title": "Containerbergingen",
+        "description": "Functionele en stijlvolle bergingen om afvalcontainers discreet aan het zicht te onttrekken."
+      },
+      "wiaty": {
+        "title": "Stalen Carports",
+        "description": "Solide overkappingen voor optimale bescherming tegen weersinvloeden."
+      },
+      "wygrodzenia": {
+        "title": "Industriële Omheiningen",
+        "description": "Betrouwbare hekwerken en afscheidingen voor magazijnen en bedrijfsterreinen."
+      },
+      "oslony": {
+        "title": "Containerombouwen",
+        "description": "Moderne ombouwen voor een opgeruimd en verzorgd aanzicht van uw terrein."
+      },
+      "scianki": {
+        "title": "Scheidingswanden",
+        "description": "Praktische modulaire wanden voor het indelen van kelders en opslagruimtes."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Distributienetwerk",
+    "title": "Waar te koop?",
+    "subtitle": "Neem contact op met onze distributeur.",
+    "modalTitle": "Distributeur",
+    "modalSubtitle": "Neem contact op met de vertegenwoordiger in uw regio",
+    "selectedCountry": "Geselecteerd land",
+    "nameLabel": "Naam (optioneel)",
+    "namePlaceholder": "Uw naam",
+    "emailLabel": "E-mailadres (verplicht)",
+    "emailPlaceholder": "Uw e-mailadres",
+    "interestLabel": "Waar bent u in geïnteresseerd?",
+    "submitBtn": "Contactaanvraag versturen",
+    "submitting": "Verzenden...",
+    "note": "Laat uw contactgegevens achter en wij sturen deze door naar onze lokale partner die contact met u opneemt.",
+    "toastDeselect": "Deselecteer \"Algemene productinformatie\" om categorieën te kiezen.",
+    "successTitle": "Succesvol verzonden!",
+    "successGreeting": "Hartelijk dank",
+    "successNotice": "We hebben uw aanvraag doorgegeven aan de distributeur in:",
+    "closeBtn": "Sluiten",
+    "interests": {
+      "general": "Algemene productinformatie",
+      "garaze": "Stalen Garages",
+      "bramy": "Garagedeuren",
+      "altany": "Containerbergingen",
+      "wiaty": "Stalen Carports",
+      "wygrodzenia": "Industriële Omheiningen",
+      "oslony": "Containerombouwen",
+      "scianki": "Scheidingswanden"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "3D-Configurator",
+    "title": "Uw project.",
+    "subtitle": "In elke dimensie.",
+    "description": "Ontwerp de ideale ruimte. Pas afmetingen, kleuren en opties in realtime aan met onze interactieve 3D-tool.",
+    "button": "Naar de configurator"
+  },
+  "storePromo": {
+    "badge": "Online Webshop",
+    "title": "Eenvoudig bestellen.",
+    "subtitle": "Rechtstreeks van de fabrikant.",
+    "description": "Bestel carports, poortautomatisering en accessoires direct bij de bron met volledige fabrieksgarantie.",
+    "boxTitle": "Complete oplossingen op één plek",
+    "benefits": [
+      "Rechtstreekse fabrieksprijzen",
+      "Ruim assortiment accessoires",
+      "Snelle orderverwerking",
+      "Veilig online afrekenen"
+    ],
+    "button": "Bekijk de webshop"
+  },
+  "b2b": {
+    "badge": "B2B-Partners",
+    "title": "Zakelijke Omgeving.",
+    "subtitle": "Documentatie voor professionals.",
+    "description": "Wij werken samen met projectontwikkelaars, architecten en wederverkopers. Volledige CAD-ondersteuning en advies.",
+    "distributor": {
+      "title": "Word distributeur",
+      "description": "Sluit u aan bij ons Europese partnernetwerk en verkoop GMS System producten met marketingondersteuning.",
+      "linkText": "Meer informatie"
+    },
+    "architect": {
+      "title": "Architectenhoek",
+      "description": "DWG-bestanden, 3D-modellen, technische fiches en certificeringen voor ontwerpers.",
+      "linkText": "Bestanden downloaden"
+    },
+    "catalogs": {
+      "title": "Catalogi & prijslijsten",
+      "description": "Actuele productcatalogi en zakelijke tarieven voor geregistreerde partners.",
+      "linkText": "Catalogi bekijken"
+    },
+    "certificate": "Gecertificeerde productkwaliteit"
+  },
+  "blog": {
+    "badge": "Kenniscentrum",
+    "title": "Laatste artikelen.",
+    "subtitle": "Inspiratie en technisch advies.",
+    "buttonAll": "Alle artikelen",
+    "readArticle": "Lees artikel",
+    "posts": [
+      {
+        "title": "Hoe bereidt u de ondergrond voor een stalen garage goed voor?",
+        "excerpt": "Een vlakke betonplaat is essentieel voor een stabiele en duurzame montage. Lees ons stappenplan.",
+        "date": "10 sep. 2026",
+        "category": "Gids"
+      },
+      {
+        "title": "Moderne containerbergingen voor wooncomplexen – trends 2026",
+        "excerpt": "Stijl en netheid in de openbare ruimte. Bekijk recente Europese projecten.",
+        "date": "28 aug. 2026",
+        "category": "Projecten"
+      },
+      {
+        "title": "Aandrijving voor kanteldeuren kiezen: waar op te letten?",
+        "excerpt": "Poortautomatisering verhoogt het comfort. Hoe berekent u de juiste trekkracht voor uw poort.",
+        "date": "15 aug. 2026",
+        "category": "Kennis"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Onze Projecten.",
+    "subtitle": "Laat u inspireren door gerealiseerde projecten van klanten in heel Europa.",
+    "viewAll": "Bekijk volledige galerij",
+    "learnMore": "MEER INFORMATIE",
+    "scrollLeft": "Scroll naar links",
+    "scrollRight": "Scroll naar rechts",
+    "items": {
+      "garaze": "Stalen Garages",
+      "wiatyRowerowe": "Fietsoverkappingen",
+      "wygrodzenia": "Industriële Omheiningen",
+      "wiatyOgrodowe": "Tuinoverkappingen",
+      "altany": "Containerbergingen",
+      "bramySegmentowe": "Sectionaaldeuren"
+    }
+  },
+  "cta": {
+    "title": "Klaar voor",
+    "titleHighlight": "vernieuwing?",
+    "description": "Ontwerp uw stalen constructie in de 3D-configurator of neem contact op met onze adviseurs voor een vrijblijvende offerte.",
+    "configBtn": "Configureer in 3D",
+    "contactBtn": "Contact opnemen"
+  }
+}

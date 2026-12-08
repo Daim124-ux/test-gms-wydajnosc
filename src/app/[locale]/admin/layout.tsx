@@ -12,7 +12,11 @@ import {
   LogOut,
   Menu,
   X,
-  Box
+  Box,
+  FileText,
+  Image as ImageIcon,
+  CreditCard,
+  Sparkles
 } from 'lucide-react';
 
 export default function AdminLayout({ children }: { children: ReactNode }) {
@@ -22,10 +26,11 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
 
   const navItems = [
     { name: 'Dashboard', href: `/${locale}/admin`, icon: LayoutDashboard },
-    { name: 'Produkty', href: `/${locale}/admin/products`, icon: Package },
-    { name: 'Zamówienia', href: `/${locale}/admin/orders`, icon: ShoppingCart },
-    { name: 'Klienci', href: `/${locale}/admin/customers`, icon: Users },
-    { name: 'Ustawienia', href: `/${locale}/admin/settings`, icon: Settings },
+    { name: 'Strony', href: `/${locale}/adminlogin?tab=pages`, icon: FileText },
+    { name: 'Media', href: `/${locale}/adminlogin?tab=media`, icon: ImageIcon },
+    { name: 'Produkty i Konfigurator', href: `/${locale}/admin/products`, icon: Package },
+    { name: 'Płatności', href: `/${locale}/adminlogin?tab=payments`, icon: CreditCard },
+    { name: 'Ustawienia', href: `/${locale}/adminlogin?tab=settings`, icon: Settings },
   ];
 
   return (
@@ -76,9 +81,13 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
           })}
         </div>
 
-        <div className="p-4 border-t border-[#E2E8F0]">
-          <Link href={`/${locale}/adminlogin`} className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-[#64748B] hover:bg-[#F1F5F9] hover:text-red-600 transition-colors">
-            <LogOut size={18} />
+        <div className="p-4 border-t border-[#E2E8F0] space-y-2">
+          <Link href={`/${locale}/adminlogin`} className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-colors shadow-xs">
+            <Box size={16} />
+            <span>GMS Admin Suite</span>
+          </Link>
+          <Link href={`/${locale}/adminlogin`} className="flex items-center gap-3 px-3 py-2 rounded-xl text-xs font-medium text-[#64748B] hover:bg-[#F1F5F9] hover:text-red-600 transition-colors">
+            <LogOut size={16} />
             Wyloguj się
           </Link>
         </div>

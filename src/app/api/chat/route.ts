@@ -3,14 +3,14 @@ import { streamText } from 'ai';
 import { findRelevantContext } from '@/lib/knowledge';
 import glossary from '@/config/glossary.json';
 
-// Skonfiguruj Groq jako klienta kompatybilnego z OpenAI
+// Skonfiguruj Groq jako klienta kompatybilnego z OpenAI (Chat Completions API)
 const groq = createOpenAI({
   apiKey: process.env.GROQ_API_KEY,
   baseURL: 'https://api.groq.com/openai/v1',
 });
 
 // Tymczasowo zmieniony model na dostępny na Twoim kluczu API
-const model = groq('openai/gpt-oss-120b');
+const model = groq.chat('openai/gpt-oss-120b');
 
 export async function POST(req: Request) {
   try {
@@ -87,20 +87,20 @@ PRIORYTETYZACJA I PRECYZJA:
 3. Jeśli użytkownik pyta o to, co widzi lub co przed chwilą kliknął, szukaj odpowiedzi w [1. AKTUALNY WIDOK]. Jeśli nie ma tam danych, posiłkuj się [2. BAZA WIEDZY]. Jeśli nadal brakuje konkretów, skieruj go do naszego zespołu: mateusz.sromek@gms-system.com.`;
 
     // 3. Wyślij prośbę do modelu Groq
-    const result = await streamText({
+    const result = streamText({
       model: model,
       messages: [
         { role: 'system', content: systemPrompt + navigationInstructions },
         ...messages.map((m: any) => ({
-          ...m,
-          content: m.content.length > 4000 ? m.content.substring(0, 4000) + '...' : m.content
+          role: m.role === 'assistant' ? 'assistant' : 'user',
+          content: String(m.content ?? '').length > 4000 ? String(m.content).substring(0, 4000) + '...' : String(m.content ?? '')
         })),
       ],
       temperature: 0.1,
     });
 
-    // 4. Zwróć stream
-    return result.toAIStreamResponse();
+    // 4. Zwróć stream tekstowy
+    return result.toTextStreamResponse();
   } catch (error: any) {
     console.error('CRITICAL: Chat API Error:', error);
 

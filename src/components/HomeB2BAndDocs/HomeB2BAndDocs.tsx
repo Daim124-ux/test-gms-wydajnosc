@@ -3,33 +3,36 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 import { FileText, Download, Briefcase, ChevronRight, ShieldCheck } from 'lucide-react';
 
-const b2bCards = [
-  {
-    icon: <Briefcase className="w-8 h-8" />,
-    title: 'Zostań dystrybutorem',
-    description: 'Dołącz do naszej sieci i oferuj produkty GMS System. Gwarantujemy wsparcie marketingowe.',
-    link: '/wspolpraca',
-    linkText: 'Dowiedz się więcej'
-  },
-  {
-    icon: <FileText className="w-8 h-8" />,
-    title: 'Strefa Architekta',
-    description: 'Pliki DWG, modele 3D, specyfikacje techniczne i atesty niezbędne do projektowania.',
-    link: '/do-pobrania',
-    linkText: 'Pobierz materiały'
-  },
-  {
-    icon: <Download className="w-8 h-8" />,
-    title: 'Katalogi i cenniki',
-    description: 'Aktualne katalogi produktowe oraz cenniki dedykowane dla partnerów biznesowych.',
-    link: '/do-pobrania',
-    linkText: 'Zobacz katalogi'
-  }
-];
-
 export default function HomeB2BAndDocs() {
+  const t = useTranslations('pages.home.b2b');
+
+  const b2bCards = [
+    {
+      icon: <Briefcase className="w-8 h-8" />,
+      title: t('distributor.title'),
+      description: t('distributor.description'),
+      link: '/wspolpraca',
+      linkText: t('distributor.linkText')
+    },
+    {
+      icon: <FileText className="w-8 h-8" />,
+      title: t('architect.title'),
+      description: t('architect.description'),
+      link: '/do-pobrania',
+      linkText: t('architect.linkText')
+    },
+    {
+      icon: <Download className="w-8 h-8" />,
+      title: t('catalogs.title'),
+      description: t('catalogs.description'),
+      link: '/do-pobrania',
+      linkText: t('catalogs.linkText')
+    }
+  ];
+
   return (
     <section className="relative w-full py-32 bg-[#050505] overflow-hidden flex flex-col items-center justify-center text-center border-t border-white/5">
       
@@ -41,7 +44,7 @@ export default function HomeB2BAndDocs() {
           viewport={{ once: true }}
           className="inline-flex items-center px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-widest text-[#ffcc33] uppercase mb-8"
         >
-          Partnerzy B2B
+          {t('badge')}
         </motion.div>
 
         <motion.h2
@@ -51,7 +54,7 @@ export default function HomeB2BAndDocs() {
           transition={{ delay: 0.1 }}
           className="text-5xl md:text-7xl font-semibold tracking-tighter text-white mb-6 max-w-4xl"
         >
-          Strefa biznesu. <span className="text-gray-500">Materiały dla profesjonalistów.</span>
+          {t('title')} <span className="text-gray-500">{t('subtitle')}</span>
         </motion.h2>
 
         <motion.p
@@ -61,7 +64,7 @@ export default function HomeB2BAndDocs() {
           transition={{ delay: 0.2 }}
           className="text-xl text-gray-400 max-w-2xl font-light mb-16 text-pretty"
         >
-          Współpracujemy z deweloperami, architektami oraz dystrybutorami. Udostępniamy pełną dokumentację i profesjonalne doradztwo.
+          {t('description')}
         </motion.p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full mb-20">
@@ -102,7 +105,7 @@ export default function HomeB2BAndDocs() {
           transition={{ delay: 0.5 }}
           className="w-full flex flex-col items-center"
         >
-          <p className="text-gray-500 uppercase tracking-widest text-xs font-semibold mb-8 text-center">Certyfikowana jakość produktów</p>
+          <p className="text-gray-500 uppercase tracking-widest text-xs font-semibold mb-8 text-center">{t('certificate')}</p>
           <div className="flex flex-wrap justify-center gap-12 opacity-40 hover:opacity-100 transition-opacity duration-500">
             <div className="flex items-center gap-2 font-bold text-2xl text-white"><ShieldCheck className="w-8 h-8 text-[#ffcc33]" /> CE</div>
             <div className="flex items-center gap-2 font-bold text-2xl text-white"><ShieldCheck className="w-8 h-8 text-[#ffcc33]" /> ITB</div>

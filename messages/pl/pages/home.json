@@ -1,0 +1,209 @@
+{
+  "hero": {
+    "badge": "LIDER PRODUKCJI W POLSCE",
+    "titlePrefix": "Producent garaży, bram garażowych, altan i wiat",
+    "titleBrand": "GMS System",
+    "description": "GMS System to firma tworzona z pasją i zaangażowaniem, z wieloletnim doświadczeniem na rynku. Jako producent garaży blaszanych, bram garażowych, wygrodzeń i wiat śmietnikowych oferujemy funkcjonalne i estetyczne rozwiązania, które zwiększają bezpieczeństwo i ułatwiają organizację przestrzeni zarówno na osiedlach, jak i na prywatnych posesjach. Poznaj nas bliżej i już dziś przekonaj się, co możesz zyskać, wybierając najwyższą jakość i wiedzę specjalistów w swojej dziedzinie!",
+    "configureBtn": "SKONFIGURUJ POD SIEBIE",
+    "realizationsBtn": "ZOBACZ REALIZACJE",
+    "categories": {
+      "garaze": "garaże stalowe",
+      "bramyGarazowe": "bramy garażowe",
+      "altany": "altany śmietnikowe",
+      "wiaty": "wiaty stalowe",
+      "wygrodzenia": "wygrodzenia przemysłowe",
+      "oslony": "osłony śmietnikowe",
+      "scianki": "ścianki działowe",
+      "zielonyDach": "altany z zielonym dachem",
+      "drzwiPiwniczne": "drzwi piwniczne",
+      "bramySegmentowe": "bramy segmentowe",
+      "garazeSuperstrong": "garaże superstrong"
+    },
+    "callouts": {
+      "garaze": "GARAŻE STALOWE",
+      "bramyGarazowe": "BRAMY GARAŻOWE",
+      "altany": "ALTANY ŚMIETNIKOWE",
+      "wiaty": "WIATY STALOWE",
+      "wygrodzenia": "WYGRODZENIA PRZEMYSŁOWE",
+      "oslony": "OSŁONY ŚMIETNIKOWE",
+      "scianki": "ŚCIANKI DZIAŁOWE",
+      "zielonyDach": "GARAŻ Z ZIELONYM DACHEM",
+      "drzwiPiwniczne": "DRZWI PIWNICZNE",
+      "bramySegmentowe": "BRAMY SEGMENTOWE",
+      "garazeSuperstrong": "GARAŻE SUPERSTRONG"
+    }
+  },
+  "about": {
+    "badge": "Jakość klasy premium",
+    "title": "Tworzeni z pasją.",
+    "titleHighlight": "Sprawdzeni w boju.",
+    "description": "Jako producent garaży blaszanych, bram garażowych, wygrodzeń i wiat śmietnikowych oferujemy funkcjonalne rozwiązania, które zwiększają bezpieczeństwo i ułatwiają organizację przestrzeni. Poznaj naszą jakość.",
+    "facts": [
+      "Ponad 30 lat doświadczenia",
+      "Tysiące zrealizowanych projektów",
+      "Dostawy w całej Europie",
+      "Rozwiązania dla domów i osiedli"
+    ]
+  },
+  "categories": {
+    "badge": "Kategorie Produktów",
+    "title": "Nasza produkcja.",
+    "subtitle": "Wybierz odpowiednie rozwiązanie.",
+    "prevCategory": "Poprzednia kategoria",
+    "nextCategory": "Następna kategoria",
+    "items": {
+      "garaze": {
+        "title": "Garaże Stalowe",
+        "description": "Trwałe i nowoczesne garaże na każdą posesję. Możliwość pełnej personalizacji pod wymiar."
+      },
+      "bramy": {
+        "title": "Bramy Garażowe",
+        "description": "Bezpieczne bramy uchylne i dwuskrzydłowe, dopasowane do Twojego garażu."
+      },
+      "altany": {
+        "title": "Altany śmietnikowe",
+        "description": "Estetyczne i funkcjonalne altany, dyskretnie maskujące przestrzeń odpadową."
+      },
+      "wiaty": {
+        "title": "Wiaty Stalowe",
+        "description": "Solidne zadaszenia chroniące przed warunkami atmosferycznymi."
+      },
+      "wygrodzenia": {
+        "title": "Wygrodzenia Przemysłowe",
+        "description": "Niezawodne systemy wygrodzeń idealne dla magazynów i obiektów przemysłowych."
+      },
+      "oslony": {
+        "title": "Osłony Śmietnikowe",
+        "description": "Nowoczesne osłony ułatwiające organizację i dbające o estetykę otoczenia."
+      },
+      "scianki": {
+        "title": "Ścianki Działowe",
+        "description": "Praktyczne rozwiązania do podziału przestrzeni magazynowych i piwnicznych."
+      }
+    }
+  },
+  "whereToBuy": {
+    "badge": "Sieć dystrybucji",
+    "title": "Gdzie kupić?",
+    "subtitle": "Skontaktuj się z naszym dystrybutorem.",
+    "modalTitle": "Dystrybutor",
+    "modalSubtitle": "Skontaktuj się z wybranym regionem",
+    "selectedCountry": "Wybrane państwo",
+    "nameLabel": "Imię (opcjonalnie)",
+    "namePlaceholder": "Twoje imię",
+    "emailLabel": "E-mail (wymagany)",
+    "emailPlaceholder": "Twój adres e-mail",
+    "interestLabel": "Co Cię interesuje?",
+    "submitBtn": "Wyślij prośbę o kontakt",
+    "submitting": "Wysyłanie...",
+    "note": "Zostaw nam swój kontakt, a my przekażemy go partnerowi, który się do Ciebie odezwie.",
+    "toastDeselect": "Odznacz \"Ogólne informacje o produktach\", aby wybrać poszczególne kategorie.",
+    "successTitle": "Wysłano pomyślnie!",
+    "successGreeting": "Dziękujemy",
+    "successNotice": "Przekazaliśmy Twoje zgłoszenie do dystrybutora w:",
+    "closeBtn": "Zamknij",
+    "interests": {
+      "general": "Ogólne informacje o produktach",
+      "garaze": "Garaże Stalowe",
+      "bramy": "Bramy Garażowe",
+      "altany": "Altany Śmietnikowe",
+      "wiaty": "Wiaty Stalowe",
+      "wygrodzenia": "Wygrodzenia Przemysłowe",
+      "oslony": "Osłony Śmietnikowe",
+      "scianki": "Ścianki Działowe"
+    }
+  },
+  "configuratorPromo": {
+    "badge": "Konfigurator 3D",
+    "title": "Twój projekt.",
+    "subtitle": "W każdym wymiarze.",
+    "description": "Zbuduj idealną przestrzeń. Zmieniaj wymiary, kolory i warianty w czasie rzeczywistym używając naszego narzędzia 3D.",
+    "button": "Przejdź do konfiguratora"
+  },
+  "storePromo": {
+    "badge": "Sklep Online",
+    "title": "Wygodne zakupy.",
+    "subtitle": "Bezpośrednio od nas.",
+    "description": "Zamawiaj gotowe wiaty, akcesoria do bram, napędy i elementy wykończeniowe prosto od producenta, bez pośredników i z gwarancją jakości.",
+    "boxTitle": "Gotowe rozwiązania w jednym miejscu",
+    "benefits": [
+      "Ceny prosto od producenta",
+      "Szeroki wybór akcesoriów",
+      "Szybka realizacja zamówień",
+      "Bezpieczne płatności online"
+    ],
+    "button": "Przejdź do sklepu"
+  },
+  "b2b": {
+    "badge": "Partnerzy B2B",
+    "title": "Strefa biznesu.",
+    "subtitle": "Materiały dla profesjonalistów.",
+    "description": "Współpracujemy z deweloperami, architektami oraz dystrybutorami. Udostępniamy pełną dokumentację i profesjonalne doradztwo.",
+    "distributor": {
+      "title": "Zostań dystrybutorem",
+      "description": "Dołącz do naszej sieci i oferuj produkty GMS System. Gwarantujemy wsparcie marketingowe.",
+      "linkText": "Dowiedz się więcej"
+    },
+    "architect": {
+      "title": "Strefa Architekta",
+      "description": "Pliki DWG, modele 3D, specyfikacje techniczne i atesty niezbędne do projektowania.",
+      "linkText": "Pobierz materiały"
+    },
+    "catalogs": {
+      "title": "Katalogi i cenniki",
+      "description": "Aktualne katalogi produktowe oraz cenniki dedykowane dla partnerów biznesowych.",
+      "linkText": "Zobacz katalogi"
+    },
+    "certificate": "Certyfikowana jakość produktów"
+  },
+  "blog": {
+    "badge": "Baza wiedzy",
+    "title": "Ostatnie wpisy.",
+    "subtitle": "Inspiracje i wiedza.",
+    "buttonAll": "Wszystkie artykuły",
+    "readArticle": "Czytaj artykuł",
+    "posts": [
+      {
+        "title": "Jak odpowiednio przygotować podłoże pod garaż blaszany?",
+        "excerpt": "Prawidłowe przygotowanie wylewki to klucz do długowieczności garażu. Zobacz nasz poradnik.",
+        "date": "10 Wrz 2026",
+        "category": "Poradnik"
+      },
+      {
+        "title": "Nowoczesne wiaty śmietnikowe na osiedlach – trendy 2026",
+        "excerpt": "Estetyka i funkcjonalność idą w parze. Przedstawiamy najnowsze realizacje.",
+        "date": "28 Sie 2026",
+        "category": "Realizacje"
+      },
+      {
+        "title": "Wybór napędu do bramy uchylnej. Na co zwrócić uwagę?",
+        "excerpt": "Automatyka bramowa ułatwia życie. Jak dobrać odpowiedni silnik do ciężaru bramy.",
+        "date": "15 Sie 2026",
+        "category": "Wiedza"
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Nasze Realizacje.",
+    "subtitle": "Zainspiruj się projektami naszych klientów.",
+    "viewAll": "Zobacz całą galerię",
+    "learnMore": "DOWIEDZ SIĘ WIĘCEJ",
+    "scrollLeft": "Przewiń w lewo",
+    "scrollRight": "Przewiń w prawo",
+    "items": {
+      "garaze": "Garaże Stalowe",
+      "wiatyRowerowe": "Wiaty Rowerowe",
+      "wygrodzenia": "Wygrodzenia",
+      "wiatyOgrodowe": "Wiaty Ogrodowe",
+      "altany": "Altany Śmietnikowe",
+      "bramySegmentowe": "Bramy Segmentowe"
+    }
+  },
+  "cta": {
+    "title": "Gotowy na",
+    "titleHighlight": "zmianę?",
+    "description": "Zaprojektuj idealną przestrzeń za pomocą naszego konfiguratora lub skontaktuj się z naszymi doradcami, aby uzyskać bezpłatną wycenę.",
+    "configBtn": "Skonfiguruj w 3D",
+    "contactBtn": "Skontaktuj się z nami"
+  }
+}
